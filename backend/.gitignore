@@ -1,0 +1,7 @@
+target/
+*.log
+.idea/
+.vscode/
+*.iml
+# Local secrets (use environment variables or this file, never commit it)
+src/main/resources/application-local.properties

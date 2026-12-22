@@ -1,0 +1,224 @@
+/* ==================== QUIZ PAGE (page-specific) ====================
+   Question/option/progress/btn-next and result-screen styling now live
+   in index.css (shared with Exam.jsx). Only this page's own card shell
+   and header remain here. */
+
+.quiz-page {
+  min-height: calc(100vh - 70px);
+  background-color: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.quiz-container {
+  background-color: var(--surface);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 760px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.10);
+}
+
+/* Header */
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.quiz-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.quiz-meta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.quiz-progress {
+  font-size: 14px;
+  color: var(--grey);
+  font-weight: 500;
+}
+
+.quiz-timer {
+  background-color: var(--warn-soft);
+  color: var(--warn-ink);
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Result card shell */
+.quiz-result {
+  background-color: var(--surface);
+  border-radius: 20px;
+  padding: 60px 40px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.10);
+  text-align: center;
+}
+
+.quiz-result h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+/* Back link, timer state, progress row */
+.quiz-back {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--grey);
+  text-decoration: none;
+  margin-bottom: 4px;
+}
+
+.quiz-back:hover { color: var(--primary); }
+
+.quiz-timer {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.quiz-timer.low {
+  background-color: var(--danger-soft);
+  color: var(--error);
+}
+
+.quiz-progress-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+/* Previous / Next */
+.quiz-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn-quiz-prev {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--dark);
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.btn-quiz-prev:hover:not(:disabled) {
+  border-color: var(--primary);
+  background-color: var(--primary-soft);
+}
+
+.btn-quiz-prev:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Question map */
+.quiz-map {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+  gap: 6px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.quiz-map-dot {
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--grey);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.quiz-map-dot:hover { border-color: var(--primary); }
+
+.quiz-map-dot.done {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-color: transparent;
+}
+
+.quiz-map-dot.current {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.quiz-submit-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.btn-quiz-finish {
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 4px;
+}
+
+.btn-quiz-finish:hover:not(:disabled) { text-decoration: underline; }
+
+/* Submit confirmation */
+.quiz-confirm {
+  margin-top: 16px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: var(--warn-soft);
+  color: var(--warn-ink);
+}
+
+.quiz-confirm p {
+  margin: 0 0 14px;
+  line-height: 1.5;
+}
+
+.quiz-confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.result-note {
+  color: var(--grey);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 480px) {
+  .quiz-container,
+  .quiz-result {
+    padding: 28px 20px;
+  }
+
+  .quiz-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .result-actions {
+    flex-direction: column;
+  }
+}

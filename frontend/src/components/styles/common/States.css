@@ -1,0 +1,57 @@
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.state-loading { display: flex; flex-direction: column; gap: 14px; padding: 1.5rem 0; }
+.skeleton-row {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface);
+  animation: fadeUp 0.4s var(--ease-out) both;
+}
+.skeleton-lines { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.skeleton {
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--surface-2) 25%, var(--primary-tint) 50%, var(--surface-2) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+.skeleton-avatar { width: 42px; height: 42px; border-radius: 12px; flex: none; }
+.skeleton-line { height: 12px; }
+.skeleton-line.short { width: 35%; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+.state-box {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  border: 1px dashed var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--muted);
+  animation: fadeUp 0.45s var(--ease-out) both;
+}
+.state-box h3 { color: var(--ink); margin: 0.4rem 0 0.3rem; font-size: 1.05rem; }
+.state-box p { margin: 0 auto; max-width: 420px; line-height: 1.55; font-size: 0.92rem; }
+.state-icon { font-size: 2.2rem; }
+.state-error { border-style: solid; border-color: var(--danger-soft); }
+.state-action {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  border: none;
+  background: var(--primary);
+  color: var(--white);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s var(--ease-out), background 0.2s;
+}
+.state-action:hover { background: var(--primary-hover); transform: translateY(-1px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton { animation: none; }
+  .skeleton-row, .state-box { animation: none; }
+}

@@ -1,0 +1,169 @@
+/* ==================== LOGIN PAGE ==================== */
+
+.login-page {
+  min-height: calc(100vh - 70px);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(183, 228, 199, 0.55), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(216, 243, 220, 0.7), transparent 45%),
+    var(--primary-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.login-card {
+  background-color: var(--surface);
+  padding: 50px 40px;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  animation: fadeUp 0.6s var(--ease-out) both;
+  width: 100%;
+  max-width: 460px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.login-brand {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.login-header h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-form .form-group input {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 15px;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--surface);
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.login-form .form-group input:focus {
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 4px rgba(82, 183, 136, 0.15);
+}
+
+/* Forgot Password */
+.login-forgot {
+  text-align: right;
+  margin-top: -8px;
+}
+
+.login-forgot a {
+  font-size: 14px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.login-forgot a:hover {
+  text-decoration: underline;
+}
+
+
+/* Submit Button */
+.btn-login-submit {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s, background-color 0.25s;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.btn-login-submit:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(45, 106, 79, 0.25);
+}
+
+/* Footer */
+.login-footer {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 14px;
+  color: var(--grey);
+}
+
+.login-footer a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 36px 24px;
+  }
+}
+.btn-login-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+
+/* Forgot / reset password pages */
+.reset-intro {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
+
+.reset-done {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: fadeUp 0.4s var(--ease-out) both;
+}
+
+.reset-done p {
+  font-size: 14.5px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.reset-done .reset-hint {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.reset-done-icon {
+  font-size: 44px;
+}
+
+.reset-link-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}

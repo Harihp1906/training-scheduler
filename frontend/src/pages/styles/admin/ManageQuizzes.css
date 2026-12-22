@@ -1,0 +1,189 @@
+/* ==================== MANAGE QUIZZES PAGE ====================
+   .modal-overlay/.modal-header/.modal-close/.modal-actions/.quiz-modal/
+   .quiz-form (base) now live in index.css. Only the "large" variant and question editor below
+   are specific to this page. */
+
+.quiz-modal-large {
+  max-width: 700px;
+  max-height: 88vh;
+  overflow-y: auto;
+}
+
+.btn-cancel {
+  background-color: var(--surface);
+  color: var(--grey);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  border: 1.5px solid var(--border);
+  transition: all 0.3s;
+}
+
+.btn-cancel:hover {
+  border-color: var(--grey);
+}
+
+.btn-create {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.3s;
+}
+
+.btn-create:hover:not(:disabled) {
+  background-color: var(--primary-light);
+}
+
+.btn-create:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Status badge -- ACTIVE handled globally (AdminSidebar.css), INACTIVE was
+   previously never styled anywhere on this page. */
+.status-badge.inactive {
+  background-color: var(--danger-soft);
+  color: var(--danger-ink);
+}
+
+/* Questions section */
+.questions-section {
+  border-top: 1.5px solid var(--border);
+  padding-top: 16px;
+}
+
+.questions-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.questions-section-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.btn-add-question {
+  background-color: var(--primary-soft);
+  color: var(--primary);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.3s;
+}
+
+.btn-add-question:hover {
+  background-color: var(--primary-tint);
+}
+
+.question-editor {
+  background-color: var(--background);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.question-editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question-editor-header h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.btn-remove-question {
+  background: none;
+  color: var(--error);
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+}
+
+.options-hint {
+  font-size: 12px;
+  color: var(--grey);
+  margin-top: 4px;
+}
+
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.option-row input[type="radio"] {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+}
+
+.option-row input[type="text"] {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  background-color: var(--surface);
+}
+
+.option-row input[type="text"]:focus {
+  border-color: var(--primary);
+}
+
+.btn-remove-option {
+  background: none;
+  color: var(--grey);
+  font-size: 16px;
+  line-height: 1;
+  padding: 4px 8px;
+  flex-shrink: 0;
+}
+
+.btn-remove-option:hover {
+  color: var(--error);
+}
+
+.btn-add-option {
+  background: none;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  align-self: flex-start;
+  margin-top: 2px;
+}
+
+@media (max-width: 640px) {
+  .quiz-modal-large {
+    max-width: 100%;
+    max-height: 92vh;
+    padding: 24px 18px;
+  }
+}
+
+.quiz-form .form-hint {
+  margin: -0.25rem 0 1rem;
+  font-size: 0.82rem;
+  color: var(--grey);
+  line-height: 1.5;
+}

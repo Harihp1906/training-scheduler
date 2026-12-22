@@ -1,0 +1,143 @@
+/* ==================== MANAGE STUDENTS PAGE ====================
+   .students-toolbar/.students-search/.students-count now live in
+   index.css -- also used as-is by ManageCertificates.jsx. */
+
+.status-badge.blocked {
+  background-color: var(--danger-soft);
+  color: var(--error);
+}
+
+.btn-toggle {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.3s;
+}
+
+.btn-toggle.block {
+  background-color: var(--danger-soft);
+  color: var(--error);
+}
+
+.btn-toggle.block:hover {
+  background-color: var(--danger-soft);
+}
+
+.btn-toggle.unblock {
+  background-color: var(--primary-tint);
+  color: var(--primary);
+}
+
+.btn-toggle.unblock:hover {
+  background-color: var(--primary-tint);
+}
+
+/* Modal shell (.modal-overlay/.modal-header/.modal-close) now lives in
+   index.css, shared with ManageQuizzes. */
+.student-modal {
+  background-color: var(--surface);
+  border-radius: 20px;
+  padding: 36px;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.2);
+}
+
+.modal-body {
+  text-align: center;
+}
+
+.modal-avatar {
+  font-size: 70px;
+  margin-bottom: 12px;
+}
+
+.modal-body h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.modal-email {
+  font-size: 14px;
+  color: var(--grey);
+  margin-bottom: 24px;
+}
+
+.modal-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 24px;
+  padding: 20px;
+  background-color: var(--surface-2);
+  border-radius: 12px;
+}
+
+.modal-stat h4 {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.modal-stat p {
+  font-size: 13px;
+  color: var(--grey);
+}
+
+.modal-info {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-info p {
+  font-size: 14px;
+  color: var(--dark);
+}
+/* Admin password reset inside the student modal */
+.modal-reset {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.modal-reset label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.modal-reset p {
+  font-size: 13px;
+  color: var(--grey);
+  margin: 4px 0 10px;
+}
+
+.modal-reset-row {
+  display: flex;
+  gap: 8px;
+}
+
+.modal-reset-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--dark);
+  font-size: 14px;
+}
+
+.modal-reset-row input:focus {
+  outline: none;
+  border-color: var(--primary);
+}

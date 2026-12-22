@@ -1,0 +1,126 @@
+/* ==================== COURSE STUDENTS PAGE ==================== */
+
+.cs-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.cs-courses {
+  background-color: var(--surface);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.cs-courses ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cs-courses-total {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 4px 8px 12px;
+}
+
+.cs-course {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--dark);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cs-course:hover { background-color: var(--surface-2); }
+
+.cs-course.active {
+  background-color: var(--primary-tint);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.cs-course:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+.cs-course-count {
+  min-width: 28px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--surface-2);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.cs-course.active .cs-course-count { background-color: var(--surface); color: var(--primary); }
+
+.cs-detail-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.cs-detail-head h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+  margin: 0 0 4px;
+}
+
+.cs-detail-sub {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.cs-search { max-width: 280px; }
+
+.cs-no-match {
+  color: var(--muted);
+  font-size: 14px;
+  padding: 24px 0;
+  text-align: center;
+}
+
+.cs-cert {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cs-cert.valid { color: var(--primary); }
+.cs-cert.pending { color: var(--warn-ink); }
+.cs-cert.rejected, .cs-cert.revoked { color: var(--error); }
+.cs-cert.none { color: var(--muted); font-weight: 400; }
+
+.status-badge.cs-blocked {
+  background-color: var(--danger-soft);
+  color: var(--error);
+}
+
+@media (max-width: 900px) {
+  .cs-layout { grid-template-columns: minmax(0, 1fr); }
+  .cs-courses ul { flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+  .cs-course { white-space: nowrap; }
+  .cs-search { max-width: none; width: 100%; }
+}

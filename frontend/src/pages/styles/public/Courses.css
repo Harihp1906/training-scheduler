@@ -1,0 +1,140 @@
+/* ==================== COURSES PAGE ==================== */
+
+.courses-page {
+  min-height: calc(100vh - 70px);
+  background-color: var(--background);
+  padding: 60px;
+}
+
+/* Header */
+.courses-header {
+  text-align: center;
+  margin-bottom: 40px;
+  animation: fadeUp 0.7s var(--ease-out) both;
+}
+
+.courses-header h1 {
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.courses-header p {
+  font-size: 16px;
+  color: var(--grey);
+}
+
+/* Toolbar */
+.courses-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.courses-search {
+  padding: 12px 20px;
+  border: 1.5px solid var(--border);
+  border-radius: 50px;
+  font-size: 15px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  width: 300px;
+  transition: border 0.3s;
+  background-color: var(--surface);
+}
+
+.courses-search:focus {
+  border-color: var(--primary);
+}
+
+.courses-categories {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cat-btn {
+  padding: 10px 22px;
+  border-radius: 50px;
+  border: 1.5px solid var(--border);
+  background-color: var(--surface);
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Inter', sans-serif;
+  color: var(--grey);
+  transition: all 0.3s;
+}
+
+.cat-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.cat-btn.active {
+  background-color: var(--primary);
+  color: var(--white);
+  border-color: var(--primary);
+}
+
+/* Grid */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Course card styling now lives in components/styles/student/CourseCard.css,
+   loaded by <CourseCard />. .course-category / .course-level live in
+   index.css (shared with CourseDetail/MyCourses). */
+
+/* No courses */
+.no-courses {
+  text-align: center;
+  padding: 60px;
+  color: var(--grey);
+  font-size: 16px;
+  grid-column: 1 / -1;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+  .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .courses-page {
+    padding: 30px 20px;
+  }
+
+  .courses-header h1 {
+    font-size: 28px;
+  }
+
+  .courses-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .courses-search {
+    width: 100%;
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+.courses-sample-note {
+  text-align: center;
+  font-size: 13px;
+  color: var(--grey);
+  margin: -10px auto 20px;
+}

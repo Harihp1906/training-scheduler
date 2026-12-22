@@ -1,0 +1,142 @@
+/* ==================== VERIFY CERTIFICATE (public) ==================== */
+
+.verify-page {
+  min-height: calc(100vh - 160px);
+  padding: 64px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: var(--background);
+}
+
+.verify-card {
+  width: 100%;
+  max-width: 620px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-md);
+  padding: 36px 32px;
+}
+
+.verify-kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.verify-card h1 {
+  font-size: 28px;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.verify-intro {
+  color: var(--grey);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.verify-page-form {
+  display: flex;
+  gap: 10px;
+}
+
+.verify-page-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.04em;
+}
+
+.verify-page-form input:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.verify-page-form button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease-out);
+}
+
+.verify-page-form button:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.verify-page-form button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.verify-outcome {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--primary);
+  background: var(--primary-tint);
+}
+
+.verify-outcome.bad {
+  border-left-color: var(--error);
+  background: var(--danger-soft);
+}
+
+.verify-outcome-icon {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.verify-outcome h2 {
+  font-size: 18px;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.verify-outcome p {
+  color: var(--grey);
+}
+
+.verify-outcome dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 16px;
+  font-size: 15px;
+}
+
+.verify-outcome dt {
+  color: var(--grey);
+}
+
+.verify-outcome dd {
+  color: var(--dark);
+  font-weight: 600;
+  margin: 0;
+}
+
+.verify-page .mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@media (max-width: 520px) {
+  .verify-card { padding: 28px 20px; }
+  .verify-page-form { flex-direction: column; }
+}

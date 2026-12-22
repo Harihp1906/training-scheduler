@@ -1,0 +1,10 @@
+# Copy to application-local.properties (git-ignored) and fill in your local values.
+DATABASE_URL=jdbc:postgresql://localhost:5432/training_scheduler
+DATABASE_USERNAME=postgres
+DATABASE_PASSWORD=your-local-password
+JWT_SECRET=replace-with-a-long-random-string-of-at-least-32-characters
+
+# Your admin account: your own email and a password of at least 8 characters.
+ADMIN_EMAIL=you@example.com
+ADMIN_PASSWORD=choose-a-strong-password
+ADMIN_NAME=Your Name

@@ -1,0 +1,4018 @@
+{
+ "1": [
+  {
+   "text": "Which function prints text to the screen in Python?",
+   "options": [
+    "echo()",
+    "print()",
+    "write()",
+    "say()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does input() always return?",
+   "options": [
+    "An integer",
+    "A float",
+    "A string",
+    "A list"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which symbol starts a comment in Python?",
+   "options": [
+    "//",
+    "#",
+    "/*",
+    "--"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is the result of 7 // 2?",
+   "options": [
+    "3.5",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword defines a function?",
+   "options": [
+    "func",
+    "function",
+    "def",
+    "fn"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does len([4, 5, 6]) return?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "15"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which data type is immutable?",
+   "options": [
+    "list",
+    "dict",
+    "set",
+    "tuple"
+   ],
+   "answer": 3
+  },
+  {
+   "text": "How do you start a block after an if statement?",
+   "options": [
+    "With { }",
+    "With a colon and indentation",
+    "With \"then\"",
+    "With begin/end"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does range(3) produce?",
+   "options": [
+    "1, 2, 3",
+    "0, 1, 2",
+    "0, 1, 2, 3",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method adds an item to the end of a list?",
+   "options": [
+    "add()",
+    "push()",
+    "append()",
+    "insert_end()"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "How do you read the value for key \"name\" in dict d?",
+   "options": [
+    "d.name",
+    "d[\"name\"]",
+    "d(name)",
+    "d->name"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which block runs when an error happens inside try?",
+   "options": [
+    "catch",
+    "except",
+    "error",
+    "finally only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which mode opens a file for adding to the end?",
+   "options": [
+    "\"r\"",
+    "\"w\"",
+    "\"a\"",
+    "\"x\""
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is the method that runs when a class object is created?",
+   "options": [
+    "__start__",
+    "__init__",
+    "create()",
+    "new()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does f\"{2 + 3}\" evaluate to?",
+   "options": [
+    "\"2 + 3\"",
+    "\"5\"",
+    "5.0",
+    "An error"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which of these is a valid variable name?",
+   "options": [
+    "2name",
+    "my-name",
+    "my_name",
+    "class"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is the type of 3.0?",
+   "options": [
+    "int",
+    "float",
+    "str",
+    "bool"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does int(\"12\") return?",
+   "options": [
+    "\"12\"",
+    "12",
+    "12.0",
+    "An error"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is 2 ** 3?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is 10 % 3?",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "3.33"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does \"Hi\" * 3 give?",
+   "options": [
+    "\"Hi3\"",
+    "\"HiHiHi\"",
+    "An error",
+    "\"Hi Hi Hi\""
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is \"python\"[0]?",
+   "options": [
+    "\"p\"",
+    "\"y\"",
+    "\"n\"",
+    "An error"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does \"Hello\".upper() return?",
+   "options": [
+    "\"hello\"",
+    "\"HELLO\"",
+    "\"Hello\"",
+    "\"hELLO\""
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword checks another condition after if?",
+   "options": [
+    "else if",
+    "elseif",
+    "elif",
+    "then"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is the value of True and False?",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "An error"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword skips to the next loop round?",
+   "options": [
+    "skip",
+    "pass",
+    "continue",
+    "next"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "How many times does \"for i in range(2, 5)\" run?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does a while loop need to eventually stop?",
+   "options": [
+    "A print()",
+    "A condition that becomes False",
+    "A return",
+    "An import"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is the last item of list L?",
+   "options": [
+    "L[0]",
+    "L[-1]",
+    "L[last]",
+    "L.end()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does [1, 2, 3][1:] give?",
+   "options": [
+    "[1]",
+    "[2, 3]",
+    "[1, 2]",
+    "[3]"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method removes and returns the last list item?",
+   "options": [
+    "remove()",
+    "pop()",
+    "delete()",
+    "cut()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which creates an empty dictionary?",
+   "options": [
+    "[]",
+    "()",
+    "{}",
+    "dict[]"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which method gives all keys of a dict?",
+   "options": [
+    "keys()",
+    "items()",
+    "all()",
+    "names()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does a set never contain?",
+   "options": [
+    "Numbers",
+    "Strings",
+    "Duplicates",
+    "More than 10 items"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does a function return if it has no return statement?",
+   "options": [
+    "0",
+    "\"\"",
+    "None",
+    "False"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is a default parameter?",
+   "options": [
+    "A parameter with a preset value",
+    "The first parameter",
+    "A global variable",
+    "A required parameter"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "How do you bring in the math module?",
+   "options": [
+    "include math",
+    "import math",
+    "using math",
+    "require math"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does math.sqrt(16) return?",
+   "options": [
+    "4.0",
+    "8",
+    "256",
+    "2"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which module gives random numbers?",
+   "options": [
+    "math",
+    "random",
+    "os",
+    "time"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement opens a file and closes it automatically?",
+   "options": [
+    "open ... close",
+    "with open(...) as f:",
+    "file.open()",
+    "try open"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which mode opens a file for reading?",
+   "options": [
+    "\"r\"",
+    "\"w\"",
+    "\"a\"",
+    "\"rw\""
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which error happens on int(\"abc\")?",
+   "options": [
+    "TypeError",
+    "ValueError",
+    "NameError",
+    "KeyError"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which error happens when you use an undefined variable?",
+   "options": [
+    "NameError",
+    "ValueError",
+    "IndexError",
+    "ZeroDivisionError"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which block always runs after try/except?",
+   "options": [
+    "else",
+    "always",
+    "finally",
+    "end"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does \"self\" refer to in a method?",
+   "options": [
+    "The class file",
+    "The current object",
+    "The parent class",
+    "A global"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How does class Dog inherit from Animal?",
+   "options": [
+    "class Dog extends Animal:",
+    "class Dog(Animal):",
+    "class Dog: Animal",
+    "class Dog < Animal:"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does [x * 2 for x in [1, 2]] give?",
+   "options": [
+    "[1, 2, 1, 2]",
+    "[2, 4]",
+    "[1, 4]",
+    "An error"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function gives the biggest item in a list?",
+   "options": [
+    "big()",
+    "max()",
+    "top()",
+    "largest()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you install a package from the terminal?",
+   "options": [
+    "python get name",
+    "pip install name",
+    "install name",
+    "import name"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does str(5) return?",
+   "options": [
+    "5",
+    "\"5\"",
+    "5.0",
+    "An error"
+   ],
+   "answer": 1
+  }
+ ],
+ "2": [
+  {
+   "text": "Which function is the starting point of a C program?",
+   "options": [
+    "start()",
+    "main()",
+    "begin()",
+    "run()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which header gives you printf()?",
+   "options": [
+    "<stdlib.h>",
+    "<string.h>",
+    "<stdio.h>",
+    "<math.h>"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which format specifier prints an int?",
+   "options": [
+    "%f",
+    "%c",
+    "%s",
+    "%d"
+   ],
+   "answer": 3
+  },
+  {
+   "text": "What does every C statement end with?",
+   "options": [
+    "A colon",
+    "A full stop",
+    "A semicolon",
+    "A new line"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is the result of 7 / 2 when both are int?",
+   "options": [
+    "3.5",
+    "3",
+    "4",
+    "An error"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which operator gives the address of a variable?",
+   "options": [
+    "*",
+    "&",
+    "#",
+    "@"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is the index of the first element of an array?",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "It depends"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How is the end of a C string marked?",
+   "options": [
+    "With a space",
+    "With '\\0'",
+    "With a newline",
+    "It is not marked"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which loop always runs its body at least once?",
+   "options": [
+    "for",
+    "while",
+    "do...while",
+    "None of them"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which keyword leaves a loop immediately?",
+   "options": [
+    "exit",
+    "stop",
+    "break",
+    "return"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does scanf(\"%d\", &n) do?",
+   "options": [
+    "Prints n",
+    "Reads an int into n",
+    "Deletes n",
+    "Declares n"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function allocates memory at run time?",
+   "options": [
+    "malloc()",
+    "alloc()",
+    "new()",
+    "mem()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What must you call to release memory from malloc()?",
+   "options": [
+    "delete()",
+    "remove()",
+    "free()",
+    "clear()"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which keyword groups related variables into one type?",
+   "options": [
+    "class",
+    "struct",
+    "group",
+    "record"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function opens a file?",
+   "options": [
+    "open()",
+    "fopen()",
+    "file()",
+    "fileopen()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which type stores a single character?",
+   "options": [
+    "string",
+    "char",
+    "chr",
+    "text"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which type stores decimal numbers?",
+   "options": [
+    "int",
+    "char",
+    "float",
+    "bool"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which specifier prints a float?",
+   "options": [
+    "%d",
+    "%f",
+    "%c",
+    "%x"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which specifier prints a string?",
+   "options": [
+    "%s",
+    "%c",
+    "%d",
+    "%p"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does #include do?",
+   "options": [
+    "Defines a function",
+    "Adds a header file before compiling",
+    "Starts main",
+    "Ends the program"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does \"return 0;\" in main usually mean?",
+   "options": [
+    "The program failed",
+    "The program finished successfully",
+    "Loop again",
+    "Nothing"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is 10 % 4?",
+   "options": [
+    "2",
+    "2.5",
+    "0",
+    "4"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does x++ do?",
+   "options": [
+    "Doubles x",
+    "Adds 1 to x",
+    "Subtracts 1",
+    "Squares x"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which operator means \"and\"?",
+   "options": [
+    "&",
+    "&&",
+    "and",
+    "||"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which operator means \"or\"?",
+   "options": [
+    "|",
+    "or",
+    "||",
+    "//"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does == check?",
+   "options": [
+    "Assignment",
+    "Equality",
+    "Address",
+    "Size"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement chooses between many fixed values?",
+   "options": [
+    "if",
+    "switch",
+    "for",
+    "goto"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does \"case\" belong to?",
+   "options": [
+    "for",
+    "while",
+    "switch",
+    "struct"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What stops a switch case from falling into the next one?",
+   "options": [
+    "continue",
+    "break",
+    "stop",
+    "end"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword skips to the next loop round?",
+   "options": [
+    "next",
+    "skip",
+    "continue",
+    "pass"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "How many times does for(i=0;i<5;i++) run?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you declare an array of 10 ints?",
+   "options": [
+    "int a(10);",
+    "int a[10];",
+    "array int a = 10;",
+    "int[10] a;"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is a function prototype?",
+   "options": [
+    "The function body",
+    "A declaration before use",
+    "A comment",
+    "A macro"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword means a function returns nothing?",
+   "options": [
+    "null",
+    "none",
+    "void",
+    "empty"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does a pointer store?",
+   "options": [
+    "A value",
+    "A memory address",
+    "A file",
+    "A function name only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does *p give when p points to x?",
+   "options": [
+    "The address of x",
+    "The value of x",
+    "The size of x",
+    "Nothing"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is NULL used for?",
+   "options": [
+    "A pointer that points nowhere",
+    "The number one",
+    "An empty string",
+    "End of file"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which function finds the length of a string?",
+   "options": [
+    "size()",
+    "strlen()",
+    "length()",
+    "len()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function copies a string?",
+   "options": [
+    "strcpy()",
+    "strcat()",
+    "copy()",
+    "strdup only"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which function compares two strings?",
+   "options": [
+    "strcmp()",
+    "compare()",
+    "==",
+    "strsame()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which header holds strlen()?",
+   "options": [
+    "<stdio.h>",
+    "<string.h>",
+    "<ctype.h>",
+    "<math.h>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you reach a struct member with a pointer p?",
+   "options": [
+    "p.name",
+    "p->name",
+    "p::name",
+    "p[name]"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does sizeof(int) give?",
+   "options": [
+    "The value of an int",
+    "The bytes an int uses",
+    "The max int",
+    "Always 1"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which mode opens a file for writing (replacing it)?",
+   "options": [
+    "\"r\"",
+    "\"w\"",
+    "\"a\"",
+    "\"x\""
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function closes a file?",
+   "options": [
+    "close()",
+    "fclose()",
+    "end()",
+    "fend()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function writes formatted text to a file?",
+   "options": [
+    "fprintf()",
+    "printf()",
+    "fwrite only",
+    "puts()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does #define PI 3.14 create?",
+   "options": [
+    "A variable",
+    "A macro replaced before compiling",
+    "A function",
+    "A struct"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is a variable declared inside a function called?",
+   "options": [
+    "Global",
+    "Local",
+    "Static only",
+    "External"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is recursion?",
+   "options": [
+    "A loop keyword",
+    "A function calling itself",
+    "A pointer type",
+    "A header"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tool turns C code into a program?",
+   "options": [
+    "An interpreter",
+    "A compiler such as gcc",
+    "A browser",
+    "A text editor"
+   ],
+   "answer": 1
+  }
+ ],
+ "3": [
+  {
+   "text": "What is the entry point method of a Java program?",
+   "options": [
+    "start()",
+    "run()",
+    "main()",
+    "init()"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which prints a line of text?",
+   "options": [
+    "print.line()",
+    "System.out.println()",
+    "console.log()",
+    "echo()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which type stores whole numbers?",
+   "options": [
+    "double",
+    "String",
+    "int",
+    "boolean"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "How do you compare the contents of two Strings?",
+   "options": [
+    "==",
+    ".equals()",
+    "=",
+    ".same()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which class reads keyboard input in beginner programs?",
+   "options": [
+    "Reader",
+    "Scanner",
+    "Input",
+    "Keyboard"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does the keyword \"new\" do?",
+   "options": [
+    "Deletes an object",
+    "Creates an object",
+    "Declares a package",
+    "Starts a loop"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is a constructor?",
+   "options": [
+    "A loop",
+    "A method that sets up a new object",
+    "A variable type",
+    "A package"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword makes a class inherit from another?",
+   "options": [
+    "implements",
+    "inherits",
+    "extends",
+    "super"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which access modifier hides a field from other classes?",
+   "options": [
+    "public",
+    "private",
+    "static",
+    "final"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is the size of an array arr?",
+   "options": [
+    "arr.size()",
+    "arr.length",
+    "arr.count",
+    "len(arr)"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which collection grows as you add items?",
+   "options": [
+    "int[]",
+    "ArrayList",
+    "String",
+    "char"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which block handles an exception?",
+   "options": [
+    "except",
+    "catch",
+    "error",
+    "handle"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword prevents a variable from being changed?",
+   "options": [
+    "static",
+    "const",
+    "final",
+    "fixed"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is a Java interface mainly used for?",
+   "options": [
+    "Storing data",
+    "Declaring methods a class must provide",
+    "Drawing windows",
+    "Reading files"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which collection stores key–value pairs?",
+   "options": [
+    "ArrayList",
+    "HashMap",
+    "LinkedList",
+    "Array"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Every Java program needs at least one…",
+   "options": [
+    "package",
+    "class",
+    "interface",
+    "import"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which type stores true or false?",
+   "options": [
+    "bool",
+    "boolean",
+    "bit",
+    "Boolean only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which type stores a single character?",
+   "options": [
+    "char",
+    "String",
+    "Character only",
+    "text"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which type stores decimal numbers by default?",
+   "options": [
+    "float",
+    "double",
+    "int",
+    "long"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does 7 / 2 give with ints?",
+   "options": [
+    "3.5",
+    "3",
+    "4",
+    "An error"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does 7 % 2 give?",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "3.5"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "How do you join two Strings?",
+   "options": [
+    "With +",
+    "With &",
+    "With .add()",
+    "With ,"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method gives the length of a String s?",
+   "options": [
+    "s.length",
+    "s.length()",
+    "s.size()",
+    "len(s)"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method turns a String to upper case?",
+   "options": [
+    "upper()",
+    "toUpperCase()",
+    "toUpper()",
+    "caps()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you turn \"42\" into an int?",
+   "options": [
+    "Integer.parseInt(\"42\")",
+    "int(\"42\")",
+    "(int)\"42\"",
+    "parse(\"42\")"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which statement chooses between many values?",
+   "options": [
+    "if",
+    "switch",
+    "for",
+    "try"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which loop is best when you know the count?",
+   "options": [
+    "for",
+    "while",
+    "do-while",
+    "switch"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is the loop form \"for (String s : list)\" called?",
+   "options": [
+    "Classic for",
+    "Enhanced for-each",
+    "while",
+    "Stream"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword returns a value from a method?",
+   "options": [
+    "give",
+    "return",
+    "yield",
+    "send"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "A method with \"void\" returns…",
+   "options": [
+    "0",
+    "null",
+    "Nothing",
+    "A String"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is method overloading?",
+   "options": [
+    "Same name, different parameters",
+    "Same method in a child class",
+    "A method that never ends",
+    "A private method"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is method overriding?",
+   "options": [
+    "Same name, different parameters",
+    "A child class giving its own version of a parent method",
+    "Deleting a method",
+    "A static method"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword calls the parent class constructor?",
+   "options": [
+    "this",
+    "super",
+    "parent",
+    "base"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword refers to the current object?",
+   "options": [
+    "self",
+    "this",
+    "me",
+    "current"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "A static method belongs to…",
+   "options": [
+    "An object",
+    "The class itself",
+    "The package",
+    "Nothing"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is encapsulation?",
+   "options": [
+    "Hiding data behind methods",
+    "Inheriting a class",
+    "Looping",
+    "Printing"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What are getters and setters?",
+   "options": [
+    "Loops",
+    "Methods to read and change private fields",
+    "Constructors",
+    "Packages"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword makes a class that cannot be instantiated directly?",
+   "options": [
+    "final",
+    "abstract",
+    "static",
+    "private"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "A class uses an interface with which keyword?",
+   "options": [
+    "extends",
+    "implements",
+    "uses",
+    "inherits"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does polymorphism allow?",
+   "options": [
+    "One reference type to hold many object types",
+    "Only one class",
+    "Faster loops",
+    "Fewer imports"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method adds to an ArrayList?",
+   "options": [
+    "add()",
+    "push()",
+    "append()",
+    "put()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method reads an ArrayList item?",
+   "options": [
+    "get()",
+    "read()",
+    "at()",
+    "item()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method adds to a HashMap?",
+   "options": [
+    "add()",
+    "put()",
+    "set()",
+    "insert()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which collection keeps only unique items?",
+   "options": [
+    "ArrayList",
+    "HashSet",
+    "LinkedList",
+    "Array"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which exception occurs on dividing an int by 0?",
+   "options": [
+    "NullPointerException",
+    "ArithmeticException",
+    "IOException",
+    "IndexOutOfBounds"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which exception happens when using a null object?",
+   "options": [
+    "NullPointerException",
+    "ArithmeticException",
+    "ClassNotFound",
+    "NumberFormatException"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which block always runs after try/catch?",
+   "options": [
+    "finally",
+    "else",
+    "end",
+    "always"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which keyword is used to throw an exception?",
+   "options": [
+    "raise",
+    "throw",
+    "error",
+    "except"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does the package statement do?",
+   "options": [
+    "Groups related classes",
+    "Imports a library",
+    "Starts a thread",
+    "Defines a loop"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is the default value of an int field?",
+   "options": [
+    "null",
+    "0",
+    "1",
+    "undefined"
+   ],
+   "answer": 1
+  }
+ ],
+ "4": [
+  {
+   "text": "Which object prints to the screen in C++?",
+   "options": [
+    "cin",
+    "cout",
+    "printf",
+    "print"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which header gives you cout?",
+   "options": [
+    "<stdio.h>",
+    "<iostream>",
+    "<string>",
+    "<vector>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which operator is used with cin?",
+   "options": [
+    "<<",
+    ">>",
+    "->",
+    "::"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does \"using namespace std;\" let you do?",
+   "options": [
+    "Skip writing std::",
+    "Use pointers",
+    "Make classes",
+    "Read files"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which type stores text in modern C++?",
+   "options": [
+    "char",
+    "string",
+    "text",
+    "str"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is a reference (int& r = x)?",
+   "options": [
+    "A copy of x",
+    "Another name for x",
+    "A pointer to a pointer",
+    "A constant"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword defines a class?",
+   "options": [
+    "struct only",
+    "class",
+    "object",
+    "type"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "By default, class members are…",
+   "options": [
+    "public",
+    "private",
+    "protected",
+    "static"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What has the same name as the class and runs on creation?",
+   "options": [
+    "Destructor",
+    "Constructor",
+    "Operator",
+    "Template"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which symbol starts a destructor name?",
+   "options": [
+    "!",
+    "~",
+    "#",
+    "-"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which container is a resizable array?",
+   "options": [
+    "vector",
+    "map",
+    "set",
+    "pair"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method adds an element to the end of a vector?",
+   "options": [
+    "add()",
+    "append()",
+    "push_back()",
+    "insert()"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does \"virtual\" allow a derived class to do?",
+   "options": [
+    "Hide data",
+    "Override the function",
+    "Delete the base",
+    "Skip constructors"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which operator frees memory created with new?",
+   "options": [
+    "free",
+    "delete",
+    "remove",
+    "drop"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword is used to write generic functions?",
+   "options": [
+    "generic",
+    "template",
+    "auto",
+    "typename only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does endl do?",
+   "options": [
+    "Ends the program",
+    "Starts a new line",
+    "Ends a loop",
+    "Clears the screen"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which type stores true or false?",
+   "options": [
+    "boolean",
+    "bool",
+    "bit",
+    "flag"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does \"auto x = 5;\" do?",
+   "options": [
+    "Errors",
+    "Lets the compiler pick the type",
+    "Makes x a string",
+    "Makes x constant"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword makes a variable read-only?",
+   "options": [
+    "final",
+    "const",
+    "static",
+    "fixed"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is 9 % 4?",
+   "options": [
+    "1",
+    "2",
+    "2.25",
+    "0"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which function reads a whole line into a string?",
+   "options": [
+    "cin >>",
+    "getline()",
+    "readline()",
+    "gets only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method gives a string's length?",
+   "options": [
+    "size() or length()",
+    "len()",
+    "count()",
+    "sizeof only"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which loop always runs at least once?",
+   "options": [
+    "for",
+    "while",
+    "do-while",
+    "range-for"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What does \"for (int x : v)\" do?",
+   "options": [
+    "Loops over each item in v",
+    "Declares v",
+    "Sorts v",
+    "Deletes v"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is function overloading?",
+   "options": [
+    "Same name, different parameters",
+    "A function inside a class only",
+    "A virtual function",
+    "Recursion"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does passing by reference allow?",
+   "options": [
+    "A copy to be made",
+    "The function to change the original",
+    "Faster printing",
+    "Nothing"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does a pointer store?",
+   "options": [
+    "A value",
+    "An address",
+    "A class",
+    "A file"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does new int create?",
+   "options": [
+    "A stack variable",
+    "An int on the heap",
+    "A class",
+    "Nothing"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which is the modern null pointer value?",
+   "options": [
+    "NULL",
+    "0",
+    "nullptr",
+    "none"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What is an object?",
+   "options": [
+    "A type definition",
+    "An instance of a class",
+    "A header",
+    "A loop"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which access level lets child classes see a member but not outsiders?",
+   "options": [
+    "public",
+    "private",
+    "protected",
+    "friend"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "How does class Dog inherit publicly from Animal?",
+   "options": [
+    "class Dog : public Animal",
+    "class Dog extends Animal",
+    "class Dog(Animal)",
+    "class Dog < Animal"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which operator reaches a member through a pointer?",
+   "options": [
+    ".",
+    "->",
+    "::",
+    "&"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is \"this\" inside a member function?",
+   "options": [
+    "A pointer to the current object",
+    "The class name",
+    "A copy",
+    "The parent"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What makes a class abstract?",
+   "options": [
+    "A pure virtual function (= 0)",
+    "The word abstract",
+    "A private constructor",
+    "No members"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is encapsulation?",
+   "options": [
+    "Keeping data private behind member functions",
+    "Using templates",
+    "Using pointers",
+    "Using loops"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which container stores key–value pairs in order of keys?",
+   "options": [
+    "vector",
+    "map",
+    "list",
+    "array"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which container keeps only unique values?",
+   "options": [
+    "vector",
+    "set",
+    "deque",
+    "stack"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which header gives std::sort?",
+   "options": [
+    "<vector>",
+    "<algorithm>",
+    "<sort>",
+    "<string>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword handles exceptions together with try?",
+   "options": [
+    "except",
+    "catch",
+    "handle",
+    "finally"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword raises an exception?",
+   "options": [
+    "raise",
+    "throw",
+    "error",
+    "signal"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which header is used for reading and writing files?",
+   "options": [
+    "<iostream>",
+    "<fstream>",
+    "<file>",
+    "<stdio>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which class writes to a file?",
+   "options": [
+    "ifstream",
+    "ofstream",
+    "cout",
+    "cin"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does \"::\" do?",
+   "options": [
+    "Accesses a scope, like std::cout",
+    "Compares values",
+    "Declares a pointer",
+    "Ends a block"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does a destructor usually do?",
+   "options": [
+    "Creates the object",
+    "Cleans up when the object ends",
+    "Copies the object",
+    "Prints the object"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which smart pointer has a single owner?",
+   "options": [
+    "shared_ptr",
+    "unique_ptr",
+    "weak_ptr",
+    "auto_ptr"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does vector.size() return?",
+   "options": [
+    "The capacity",
+    "The number of elements",
+    "The bytes used",
+    "The last element"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is the first index of a vector?",
+   "options": [
+    "1",
+    "0",
+    "-1",
+    "It varies"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword lets a function be replaced in a child class?",
+   "options": [
+    "override only",
+    "virtual",
+    "static",
+    "inline"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tool turns C++ code into a program?",
+   "options": [
+    "An interpreter",
+    "A compiler such as g++",
+    "A browser",
+    "A linker only"
+   ],
+   "answer": 1
+  }
+ ],
+ "5": [
+  {
+   "text": "What does HTML stand for?",
+   "options": [
+    "Hyper Text Markup Language",
+    "High Text Machine Language",
+    "Hyperlink Tool Markup Language",
+    "Home Tool Markup Language"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which tag makes the largest heading?",
+   "options": [
+    "<head>",
+    "<h6>",
+    "<h1>",
+    "<header>"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which tag creates a link?",
+   "options": [
+    "<link>",
+    "<a>",
+    "<href>",
+    "<url>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which attribute gives an image its text alternative?",
+   "options": [
+    "title",
+    "src",
+    "alt",
+    "name"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which tag holds a numbered list?",
+   "options": [
+    "<ul>",
+    "<ol>",
+    "<li>",
+    "<dl>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Where does CSS usually go?",
+   "options": [
+    "In a .css file linked from <head>",
+    "Inside <title>",
+    "In a .js file only",
+    "In the URL"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which CSS selector targets class=\"box\"?",
+   "options": [
+    "#box",
+    ".box",
+    "box",
+    "*box"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property changes text colour?",
+   "options": [
+    "font-color",
+    "text-color",
+    "color",
+    "fg"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "In the box model, what is between the border and the content?",
+   "options": [
+    "margin",
+    "padding",
+    "outline",
+    "gap"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which display value puts children in a row easily?",
+   "options": [
+    "block",
+    "inline",
+    "flex",
+    "none"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which keyword declares a variable that can change in JavaScript?",
+   "options": [
+    "const",
+    "let",
+    "fixed",
+    "var only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you select an element by id in JavaScript?",
+   "options": [
+    "document.getElementById()",
+    "document.id()",
+    "select()",
+    "getId()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method listens for a click?",
+   "options": [
+    "onClick()",
+    "addEventListener()",
+    "listen()",
+    "click.add()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does === check?",
+   "options": [
+    "Value only",
+    "Value and type",
+    "Type only",
+    "Assignment"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which media feature is used for responsive layouts?",
+   "options": [
+    "@media (max-width: …)",
+    "@screen",
+    "@responsive",
+    "@size"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which tag holds the visible page content?",
+   "options": [
+    "<head>",
+    "<body>",
+    "<html>",
+    "<meta>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tag sets the text in the browser tab?",
+   "options": [
+    "<header>",
+    "<title>",
+    "<name>",
+    "<tab>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tag makes a paragraph?",
+   "options": [
+    "<p>",
+    "<para>",
+    "<text>",
+    "<pg>"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which tag shows an image?",
+   "options": [
+    "<image>",
+    "<img>",
+    "<pic>",
+    "<src>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which attribute holds a link's address?",
+   "options": [
+    "src",
+    "href",
+    "link",
+    "url"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tag holds a bulleted list?",
+   "options": [
+    "<ol>",
+    "<ul>",
+    "<bl>",
+    "<list>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tag makes a table row?",
+   "options": [
+    "<td>",
+    "<tr>",
+    "<th>",
+    "<row>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tag holds form fields?",
+   "options": [
+    "<input>",
+    "<form>",
+    "<fieldset> only",
+    "<field>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which input type hides typed characters?",
+   "options": [
+    "text",
+    "hidden",
+    "password",
+    "secret"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which tag is a semantic area for site navigation?",
+   "options": [
+    "<div>",
+    "<nav>",
+    "<menu>",
+    "<links>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does CSS stand for?",
+   "options": [
+    "Cascading Style Sheets",
+    "Creative Style System",
+    "Computer Style Sheets",
+    "Colour Style Syntax"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which selector targets id=\"main\"?",
+   "options": [
+    ".main",
+    "#main",
+    "main",
+    "@main"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property sets the background colour?",
+   "options": [
+    "color",
+    "background-color",
+    "bg",
+    "fill"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property changes text size?",
+   "options": [
+    "text-size",
+    "font-size",
+    "size",
+    "font-weight"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property makes text bold?",
+   "options": [
+    "font-style",
+    "font-weight",
+    "text-bold",
+    "bold"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property adds space outside the border?",
+   "options": [
+    "padding",
+    "margin",
+    "gap",
+    "spacing"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property rounds corners?",
+   "options": [
+    "corner",
+    "border-radius",
+    "round",
+    "radius"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property centres items along the main axis in flexbox?",
+   "options": [
+    "align-items",
+    "justify-content",
+    "text-align",
+    "place"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which display value creates a grid layout?",
+   "options": [
+    "flex",
+    "grid",
+    "table",
+    "block"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which pseudo-class styles an element when the mouse is over it?",
+   "options": [
+    ":active",
+    ":hover",
+    ":focus",
+    ":over"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which unit is relative to the root font size?",
+   "options": [
+    "px",
+    "rem",
+    "cm",
+    "pt"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tag adds JavaScript to a page?",
+   "options": [
+    "<js>",
+    "<script>",
+    "<code>",
+    "<javascript>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword declares a variable that cannot be reassigned?",
+   "options": [
+    "let",
+    "var",
+    "const",
+    "fixed"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "How do you print to the browser console?",
+   "options": [
+    "print()",
+    "console.log()",
+    "echo()",
+    "log()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What type is \"5\" in JavaScript?",
+   "options": [
+    "number",
+    "string",
+    "boolean",
+    "object"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which creates an array?",
+   "options": [
+    "{}",
+    "[]",
+    "()",
+    "<>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method adds an item to the end of an array?",
+   "options": [
+    "push()",
+    "add()",
+    "append()",
+    "insert()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "How do you write an arrow function?",
+   "options": [
+    "function => {}",
+    "() => {}",
+    "=> () {}",
+    "fn() {}"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which property changes the text inside an element?",
+   "options": [
+    "innerText / textContent",
+    "value only",
+    "html",
+    "text()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method selects the first element matching a CSS selector?",
+   "options": [
+    "querySelector()",
+    "getElement()",
+    "select()",
+    "find()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which loop goes through each item of an array as a method?",
+   "options": [
+    "forEach()",
+    "loop()",
+    "each()",
+    "iterate()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does JSON.parse() do?",
+   "options": [
+    "Turns a JSON string into an object",
+    "Turns an object into a string",
+    "Fetches data",
+    "Prints JSON"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which function loads data from a URL?",
+   "options": [
+    "fetch()",
+    "get()",
+    "load()",
+    "ajax()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which meta tag helps pages fit mobile screens?",
+   "options": [
+    "<meta charset>",
+    "<meta name=\"viewport\">",
+    "<meta mobile>",
+    "<meta size>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Where is localStorage data kept?",
+   "options": [
+    "On the server",
+    "In the browser",
+    "In the HTML file",
+    "In CSS"
+   ],
+   "answer": 1
+  }
+ ],
+ "6": [
+  {
+   "text": "What is React mainly used for?",
+   "options": [
+    "Databases",
+    "Building user interfaces",
+    "Server hosting",
+    "Styling only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What syntax lets you write HTML-like code in JavaScript?",
+   "options": [
+    "JSON",
+    "JSX",
+    "XML",
+    "HTMX"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "A React component is usually a…",
+   "options": [
+    "CSS file",
+    "Function that returns JSX",
+    "Database table",
+    "HTML file"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you pass data into a component?",
+   "options": [
+    "state",
+    "props",
+    "refs",
+    "keys"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which hook stores a value that changes over time?",
+   "options": [
+    "useEffect",
+    "useState",
+    "useRef",
+    "useMemo"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which attribute sets a CSS class in JSX?",
+   "options": [
+    "class",
+    "className",
+    "style",
+    "cssClass"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which hook runs code after the component renders?",
+   "options": [
+    "useState",
+    "useEffect",
+    "useContext",
+    "useId"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What should each item in a rendered list have?",
+   "options": [
+    "An id attribute",
+    "A unique key prop",
+    "A ref",
+    "A class"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you handle a button click in JSX?",
+   "options": [
+    "onclick=\"…\"",
+    "onClick={handler}",
+    "click={handler}",
+    "on-click={handler}"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Can a component change its own props?",
+   "options": [
+    "Yes, anytime",
+    "No, props are read-only",
+    "Only in useEffect",
+    "Only with refs"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which library is commonly used for page routing in React?",
+   "options": [
+    "React Router",
+    "Redux",
+    "Axios",
+    "Jest"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "How do you show something only when a condition is true?",
+   "options": [
+    "if inside JSX tags",
+    "condition && <Item />",
+    "v-if",
+    "show={false}"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does a controlled input use for its value?",
+   "options": [
+    "A DOM query",
+    "State",
+    "A global variable",
+    "Local storage only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function is often used to load data from an API?",
+   "options": [
+    "fetch()",
+    "load()",
+    "get()",
+    "pull()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does \"lifting state up\" mean?",
+   "options": [
+    "Deleting state",
+    "Moving state to a shared parent",
+    "Storing state in CSS",
+    "Using fewer components"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which command creates a new React app with Vite?",
+   "options": [
+    "npm create vite@latest",
+    "npm new react",
+    "react init",
+    "npx react"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "A component name must start with…",
+   "options": [
+    "A lowercase letter",
+    "A capital letter",
+    "An underscore",
+    "A number"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "JSX must return…",
+   "options": [
+    "Many root elements",
+    "One root element (or a fragment)",
+    "Only text",
+    "Only divs"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is <>...</> called?",
+   "options": [
+    "A portal",
+    "A fragment",
+    "A ref",
+    "A slot"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you put a JavaScript value inside JSX?",
+   "options": [
+    "{{ value }}",
+    "{value}",
+    "$value",
+    "<%= value %>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does useState return?",
+   "options": [
+    "Only the value",
+    "A value and a function to update it",
+    "A promise",
+    "A ref"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How should you update state that depends on the old value?",
+   "options": [
+    "Change it directly",
+    "setCount(c => c + 1)",
+    "count++",
+    "this.count++"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What happens when state changes?",
+   "options": [
+    "Nothing",
+    "The component re-renders",
+    "The page reloads",
+    "The app closes"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does an empty dependency array [] in useEffect mean?",
+   "options": [
+    "Run every render",
+    "Run once after the first render",
+    "Never run",
+    "Run on unmount only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What can a useEffect return?",
+   "options": [
+    "JSX",
+    "A cleanup function",
+    "A state value",
+    "A CSS class"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method turns an array into a list of elements?",
+   "options": [
+    "forEach()",
+    "map()",
+    "filter()",
+    "reduce()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method keeps only some items of an array?",
+   "options": [
+    "map()",
+    "filter()",
+    "find()",
+    "push()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you write inline styles in JSX?",
+   "options": [
+    "style=\"color: red\"",
+    "style={{ color: \"red\" }}",
+    "css={red}",
+    "style=color:red"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you stop a form from reloading the page?",
+   "options": [
+    "return false",
+    "e.preventDefault()",
+    "stopReload()",
+    "e.stop()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which prop gives a child component's inner content?",
+   "options": [
+    "inner",
+    "children",
+    "content",
+    "slot"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How does a child tell its parent something happened?",
+   "options": [
+    "By changing props",
+    "By calling a function passed as a prop",
+    "By using CSS",
+    "It cannot"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which hook reads shared data without passing props down?",
+   "options": [
+    "useState",
+    "useContext",
+    "useEffect",
+    "useId"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which hook keeps a value without causing re-renders?",
+   "options": [
+    "useRef",
+    "useState",
+    "useMemo",
+    "useReducer"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is a custom hook?",
+   "options": [
+    "A function starting with \"use\" that uses other hooks",
+    "A class",
+    "A CSS file",
+    "A route"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Where can hooks be called?",
+   "options": [
+    "Inside loops",
+    "At the top level of components or custom hooks",
+    "In any function",
+    "In CSS"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which component wraps routes in React Router?",
+   "options": [
+    "<Switch> only",
+    "<Routes>",
+    "<Pages>",
+    "<Router> only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which component makes a link without a page reload?",
+   "options": [
+    "<a>",
+    "<Link>",
+    "<Href>",
+    "<Go>"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which hook reads URL parameters like /user/:id?",
+   "options": [
+    "useParams",
+    "useQuery",
+    "useLocation only",
+    "useId"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which hook changes page from code?",
+   "options": [
+    "useNavigate",
+    "useRoute",
+    "useGo",
+    "useHistory only"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is the virtual DOM?",
+   "options": [
+    "A copy React uses to work out what changed",
+    "A browser plugin",
+    "A CSS engine",
+    "A database"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Why use async/await with fetch?",
+   "options": [
+    "To wait for the response more readably",
+    "To speed up CSS",
+    "To skip errors",
+    "To make state"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What should you show while data is loading?",
+   "options": [
+    "Nothing ever",
+    "A loading message or spinner",
+    "An error",
+    "The old page"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which file usually starts a Vite React app?",
+   "options": [
+    "main.jsx",
+    "index.html only",
+    "App.css",
+    "package.json"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which command starts the development server in Vite?",
+   "options": [
+    "npm run dev",
+    "npm go",
+    "npm serve",
+    "npm react"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which command builds the app for production?",
+   "options": [
+    "npm run build",
+    "npm build-app",
+    "npm run make",
+    "npm deploy"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is \"props drilling\"?",
+   "options": [
+    "Passing props through many levels",
+    "Deleting props",
+    "Typing props",
+    "Styling props"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which value of a checkbox should a controlled input read?",
+   "options": [
+    "e.target.value",
+    "e.target.checked",
+    "e.checked",
+    "e.value"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does key help React do?",
+   "options": [
+    "Style items",
+    "Track which list items changed",
+    "Sort items",
+    "Hide items"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which is a falsy value that JSX does not render?",
+   "options": [
+    "0",
+    "false",
+    "\"0\"",
+    "[]"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does React.StrictMode do in development?",
+   "options": [
+    "Adds extra checks and warnings",
+    "Makes the app faster",
+    "Disables hooks",
+    "Hides errors"
+   ],
+   "answer": 0
+  }
+ ],
+ "7": [
+  {
+   "text": "Which statement reads data from a table?",
+   "options": [
+    "GET",
+    "SELECT",
+    "READ",
+    "FETCH"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which clause filters rows?",
+   "options": [
+    "ORDER BY",
+    "WHERE",
+    "GROUP BY",
+    "FROM"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement adds a new row?",
+   "options": [
+    "ADD",
+    "INSERT INTO",
+    "UPDATE",
+    "CREATE ROW"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement changes existing rows?",
+   "options": [
+    "MODIFY",
+    "CHANGE",
+    "UPDATE",
+    "ALTER ROW"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "What happens if you run DELETE without WHERE?",
+   "options": [
+    "Nothing",
+    "Every row is deleted",
+    "Only the first row is deleted",
+    "An error always"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which clause sorts results?",
+   "options": [
+    "SORT BY",
+    "ORDER BY",
+    "GROUP BY",
+    "ARRANGE"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword sorts from highest to lowest?",
+   "options": [
+    "ASC",
+    "DESC",
+    "DOWN",
+    "REVERSE"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function counts rows?",
+   "options": [
+    "SUM()",
+    "COUNT()",
+    "TOTAL()",
+    "NUM()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which clause is used with aggregate results to filter groups?",
+   "options": [
+    "WHERE",
+    "HAVING",
+    "LIMIT",
+    "ON"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which join returns only matching rows from both tables?",
+   "options": [
+    "LEFT JOIN",
+    "INNER JOIN",
+    "FULL JOIN",
+    "CROSS JOIN"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What uniquely identifies each row in a table?",
+   "options": [
+    "Foreign key",
+    "Primary key",
+    "Index name",
+    "Column alias"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which pattern matches names starting with \"A\" using LIKE?",
+   "options": [
+    "'%A'",
+    "'A%'",
+    "'_A'",
+    "'A_'"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword removes duplicate rows from results?",
+   "options": [
+    "UNIQUE",
+    "DISTINCT",
+    "SINGLE",
+    "ONLY"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement creates a new table?",
+   "options": [
+    "MAKE TABLE",
+    "NEW TABLE",
+    "CREATE TABLE",
+    "ADD TABLE"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "How do you check for a missing value?",
+   "options": [
+    "= NULL",
+    "IS NULL",
+    "== NULL",
+    "EMPTY()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does SQL stand for?",
+   "options": [
+    "Structured Query Language",
+    "Simple Query List",
+    "Standard Question Language",
+    "Sequential Query Logic"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does SELECT * mean?",
+   "options": [
+    "Select the first column",
+    "Select all columns",
+    "Select all tables",
+    "Select nothing"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword gives a column a temporary name?",
+   "options": [
+    "RENAME",
+    "AS",
+    "NAME",
+    "ALIAS"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword limits the number of rows returned (in MySQL/SQLite)?",
+   "options": [
+    "TOP",
+    "LIMIT",
+    "MAX",
+    "FIRST"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which operator checks a range of values?",
+   "options": [
+    "IN",
+    "BETWEEN",
+    "RANGE",
+    "WITHIN"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which operator checks against a list of values?",
+   "options": [
+    "IN",
+    "BETWEEN",
+    "LIST",
+    "ANY"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which combines conditions so both must be true?",
+   "options": [
+    "OR",
+    "AND",
+    "NOT",
+    "BOTH"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which wildcard in LIKE matches exactly one character?",
+   "options": [
+    "%",
+    "_",
+    "*",
+    "?"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function gives the total of a column?",
+   "options": [
+    "COUNT()",
+    "SUM()",
+    "TOTAL()",
+    "ADD()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function gives the average?",
+   "options": [
+    "MEAN()",
+    "AVG()",
+    "MID()",
+    "MED()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function gives the largest value?",
+   "options": [
+    "TOP()",
+    "MAX()",
+    "BIG()",
+    "HIGH()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does GROUP BY do?",
+   "options": [
+    "Sorts rows",
+    "Puts rows with the same value into groups",
+    "Deletes duplicates",
+    "Joins tables"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does a foreign key do?",
+   "options": [
+    "Links a row to a row in another table",
+    "Encrypts data",
+    "Sorts data",
+    "Makes a column unique only"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which join keeps all rows from the left table?",
+   "options": [
+    "INNER JOIN",
+    "LEFT JOIN",
+    "RIGHT JOIN",
+    "SELF JOIN"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which keyword sets the join condition?",
+   "options": [
+    "WHERE",
+    "ON",
+    "USING only",
+    "WITH"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which constraint stops a column from being empty?",
+   "options": [
+    "UNIQUE",
+    "NOT NULL",
+    "CHECK",
+    "DEFAULT"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which constraint stops duplicate values in a column?",
+   "options": [
+    "UNIQUE",
+    "NOT NULL",
+    "INDEX",
+    "PRIMARY only"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which statement changes a table's structure?",
+   "options": [
+    "UPDATE",
+    "ALTER TABLE",
+    "CHANGE TABLE",
+    "MODIFY"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement deletes a whole table?",
+   "options": [
+    "DELETE TABLE",
+    "DROP TABLE",
+    "REMOVE TABLE",
+    "CLEAR TABLE"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which data type stores text of varying length?",
+   "options": [
+    "INT",
+    "VARCHAR",
+    "DATE",
+    "BOOLEAN"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which data type stores whole numbers?",
+   "options": [
+    "VARCHAR",
+    "INT",
+    "TEXT",
+    "DATE"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "In SQL, how are text values usually written?",
+   "options": [
+    "In single quotes",
+    "In brackets",
+    "Without quotes",
+    "In backticks only"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is a subquery?",
+   "options": [
+    "A query inside another query",
+    "A broken query",
+    "A table copy",
+    "A type of join"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does COUNT(*) return for an empty table?",
+   "options": [
+    "NULL",
+    "0",
+    "1",
+    "An error"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which clause comes first in a SELECT statement?",
+   "options": [
+    "WHERE",
+    "FROM",
+    "ORDER BY",
+    "GROUP BY"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is the correct order?",
+   "options": [
+    "SELECT, WHERE, FROM",
+    "SELECT, FROM, WHERE, ORDER BY",
+    "FROM, SELECT, ORDER BY",
+    "WHERE, SELECT, FROM"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does an index help with?",
+   "options": [
+    "Faster searching",
+    "Smaller tables",
+    "Security",
+    "Backups"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does a view store?",
+   "options": [
+    "A saved query you can select from",
+    "A copy of all data",
+    "An image",
+    "A user"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does AUTO_INCREMENT (or AUTOINCREMENT) do?",
+   "options": [
+    "Gives each new row the next number",
+    "Speeds up queries",
+    "Deletes old rows",
+    "Sorts rows"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which keyword gives a default value to a column?",
+   "options": [
+    "INITIAL",
+    "DEFAULT",
+    "PRESET",
+    "VALUE"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is a table row also called?",
+   "options": [
+    "A field",
+    "A record",
+    "A schema",
+    "A key"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is a table column also called?",
+   "options": [
+    "A record",
+    "A field",
+    "A tuple",
+    "A view"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement saves a transaction's changes?",
+   "options": [
+    "SAVE",
+    "COMMIT",
+    "END",
+    "APPLY"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which statement undoes a transaction's changes?",
+   "options": [
+    "UNDO",
+    "ROLLBACK",
+    "CANCEL",
+    "REVERT"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function joins two text values in many databases?",
+   "options": [
+    "CONCAT()",
+    "JOIN()",
+    "MERGE()",
+    "ADD()"
+   ],
+   "answer": 0
+  }
+ ],
+ "8": [
+  {
+   "text": "Which library is mainly used for tables of data in Python?",
+   "options": [
+    "NumPy",
+    "pandas",
+    "Flask",
+    "Requests"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is a pandas table called?",
+   "options": [
+    "Sheet",
+    "DataFrame",
+    "Grid",
+    "Matrix"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which function reads a CSV file into pandas?",
+   "options": [
+    "pd.open_csv()",
+    "pd.read_csv()",
+    "pd.load()",
+    "pd.csv()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method shows the first 5 rows?",
+   "options": [
+    "top()",
+    "first()",
+    "head()",
+    "start()"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which library is used for fast number arrays?",
+   "options": [
+    "NumPy",
+    "Matplotlib",
+    "Seaborn",
+    "Jupyter"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is the mean of 2, 4 and 6?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "12"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is the median of 1, 3, 9?",
+   "options": [
+    "3",
+    "4.33",
+    "9",
+    "1"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method finds missing values in pandas?",
+   "options": [
+    "isna()",
+    "missing()",
+    "empty()",
+    "nulls()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which library is commonly used to draw charts?",
+   "options": [
+    "Matplotlib",
+    "pandas only",
+    "SQLAlchemy",
+    "BeautifulSoup"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which chart best shows how values change over time?",
+   "options": [
+    "Pie chart",
+    "Line chart",
+    "Scatter only",
+    "Table"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which pandas method groups rows to summarise them?",
+   "options": [
+    "groupby()",
+    "collect()",
+    "bundle()",
+    "split()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Why do we split data into training and test sets?",
+   "options": [
+    "To save space",
+    "To check the model on unseen data",
+    "To make charts",
+    "To remove nulls"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Predicting a number (like a price) is called…",
+   "options": [
+    "Classification",
+    "Regression",
+    "Clustering",
+    "Sorting"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which library provides beginner machine learning models?",
+   "options": [
+    "scikit-learn",
+    "Django",
+    "Pillow",
+    "Tkinter"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does correlation describe?",
+   "options": [
+    "How two variables move together",
+    "The size of a file",
+    "The number of rows",
+    "A chart colour"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does a data scientist mainly do?",
+   "options": [
+    "Draws logos",
+    "Finds insights from data",
+    "Builds hardware",
+    "Writes emails"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which tool lets you mix code, text and charts in one file?",
+   "options": [
+    "Notepad",
+    "Jupyter Notebook",
+    "Paint",
+    "Terminal only"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How is pandas usually imported?",
+   "options": [
+    "import pandas as pd",
+    "import pd",
+    "from pandas import *",
+    "include pandas"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "How is NumPy usually imported?",
+   "options": [
+    "import numpy as np",
+    "import np",
+    "import num",
+    "using numpy"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does df.shape tell you?",
+   "options": [
+    "Column names",
+    "Rows and columns count",
+    "Data types",
+    "The first row"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does df.describe() show?",
+   "options": [
+    "Summary statistics",
+    "Only column names",
+    "The last rows",
+    "A chart"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does df.info() show?",
+   "options": [
+    "Column types and non-null counts",
+    "A chart",
+    "Only the mean",
+    "The index only"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "How do you select the column \"age\"?",
+   "options": [
+    "df.age()",
+    "df[\"age\"]",
+    "df(age)",
+    "df->age"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "How do you keep rows where age > 30?",
+   "options": [
+    "df[df[\"age\"] > 30]",
+    "df.age > 30",
+    "df.where(30)",
+    "df.filter(age)"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method removes rows with missing values?",
+   "options": [
+    "dropna()",
+    "remove()",
+    "clean()",
+    "delnull()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method fills missing values?",
+   "options": [
+    "fillna()",
+    "fill()",
+    "replace_null()",
+    "pad()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method sorts a DataFrame by a column?",
+   "options": [
+    "sort()",
+    "sort_values()",
+    "order()",
+    "arrange()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method counts each unique value in a column?",
+   "options": [
+    "value_counts()",
+    "count()",
+    "unique_count()",
+    "tally()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method joins two DataFrames on a key?",
+   "options": [
+    "merge()",
+    "add()",
+    "stack()",
+    "link()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is the mode of 1, 2, 2, 3?",
+   "options": [
+    "1",
+    "2",
+    "2.0 mean",
+    "3"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What does standard deviation measure?",
+   "options": [
+    "The middle value",
+    "How spread out values are",
+    "The biggest value",
+    "The count"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "What is an outlier?",
+   "options": [
+    "A value far from the others",
+    "A missing value",
+    "A column name",
+    "A chart"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which chart shows the distribution of one number column?",
+   "options": [
+    "Histogram",
+    "Pie chart",
+    "Line chart",
+    "Map"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which chart shows the relationship between two number columns?",
+   "options": [
+    "Bar chart",
+    "Scatter plot",
+    "Pie chart",
+    "Table"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which chart compares totals across categories?",
+   "options": [
+    "Bar chart",
+    "Scatter plot",
+    "Histogram",
+    "Line chart"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which function shows a Matplotlib chart?",
+   "options": [
+    "plt.show()",
+    "plt.display()",
+    "plt.open()",
+    "plt.draw_now()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which function adds a title to a Matplotlib chart?",
+   "options": [
+    "plt.title()",
+    "plt.name()",
+    "plt.head()",
+    "plt.label()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does a correlation of close to 0 suggest?",
+   "options": [
+    "A strong link",
+    "Little or no straight-line link",
+    "A perfect link",
+    "Missing data"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Sorting emails into spam or not spam is…",
+   "options": [
+    "Regression",
+    "Classification",
+    "Clustering",
+    "Visualisation"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Grouping customers with no labels is…",
+   "options": [
+    "Classification",
+    "Regression",
+    "Clustering",
+    "Sorting"
+   ],
+   "answer": 2
+  },
+  {
+   "text": "Which scikit-learn function splits data into train and test?",
+   "options": [
+    "train_test_split()",
+    "split()",
+    "divide()",
+    "sample()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which method trains a scikit-learn model?",
+   "options": [
+    "train()",
+    "fit()",
+    "learn()",
+    "run()"
+   ],
+   "answer": 1
+  },
+  {
+   "text": "Which method makes predictions?",
+   "options": [
+    "predict()",
+    "guess()",
+    "output()",
+    "answer()"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What are features in machine learning?",
+   "options": [
+    "The input columns",
+    "The answers",
+    "The charts",
+    "The errors"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is the target (label)?",
+   "options": [
+    "The value you want to predict",
+    "Any input column",
+    "The index",
+    "The file name"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is overfitting?",
+   "options": [
+    "A model that learns the training data too closely and fails on new data",
+    "A model that is too simple",
+    "Missing data",
+    "A big chart"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "Which metric is common for classification?",
+   "options": [
+    "Accuracy",
+    "Mean only",
+    "Row count",
+    "Shape"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is a common split for train/test data?",
+   "options": [
+    "80% / 20%",
+    "10% / 90%",
+    "50% / 0%",
+    "100% / 100%"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What does CSV stand for?",
+   "options": [
+    "Comma-Separated Values",
+    "Column Sorted Values",
+    "Common Spreadsheet View",
+    "Coded Sheet Values"
+   ],
+   "answer": 0
+  },
+  {
+   "text": "What is the first step before building a model?",
+   "options": [
+    "Clean and explore the data",
+    "Publish the results",
+    "Pick a colour",
+    "Write a report"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+/* ==================== STUDENT DASHBOARD (page-specific) ====================
+   Shared student chrome (page shell, sidebar, main) now lives in
+   components/styles/student/StudentSidebar.css, loaded by
+   <StudentSidebar /> on every student sidebar page. .progress-bar/
+   .progress-fill live in index.css (used well beyond this page). Only
+   stats and the enrolled-courses list are unique to this page. */
+
+/* Stats */
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.dash-stat-card {
+  background-color: var(--surface);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  text-align: center;
+}
+
+.dash-stat-card h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.dash-stat-card p {
+  font-size: 14px;
+  color: var(--grey);
+  font-weight: 500;
+}
+
+/* Section */
+.dashboard-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+/* Enrolled Courses */
+.enrolled-courses {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.enrolled-card {
+  background-color: var(--surface);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.enrolled-info {
+  flex: 1;
+}
+
+.enrolled-info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.enrolled-info p {
+  font-size: 13px;
+  color: var(--grey);
+}
+
+.enrolled-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 200px;
+}
+
+.enrolled-progress span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  min-width: 35px;
+}
+
+.btn-continue {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  white-space: nowrap;
+}
+
+.btn-continue:hover {
+  background-color: var(--primary-light);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .enrolled-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .enrolled-progress {
+    min-width: 0;
+  }
+
+  .btn-continue {
+    text-align: center;
+  }
+}
+
+/* ---------- Welcome, streak, resume ---------- */
+.dash-welcome-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.streak-chip {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.55rem 1rem; border-radius: 999px;
+  background: var(--surface-2); color: var(--muted); font-size: 0.85rem;
+  border: 1px solid var(--border);
+}
+.streak-chip strong { font-size: 1.15rem; color: var(--ink); }
+.streak-chip.on { background: var(--warn-soft); color: var(--warn-ink); border-color: transparent; }
+.streak-chip.on strong { color: var(--warn-ink); }
+.streak-chip.on .streak-flame { animation: flicker 1.8s ease-in-out infinite; display: inline-block; }
+.streak-chip:not(.on) .streak-flame { filter: grayscale(1); opacity: 0.6; }
+@keyframes flicker { 0%, 100% { transform: scale(1) rotate(0); } 50% { transform: scale(1.15) rotate(-6deg); } }
+
+.resume-card {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1.1rem 1.3rem; margin-bottom: 1.5rem;
+  border-radius: 16px; text-decoration: none; color: var(--ink);
+  background: linear-gradient(120deg, var(--primary-soft), var(--surface));
+  border: 1px solid var(--primary-tint);
+  box-shadow: var(--shadow-sm);
+  animation: fadeUp 0.5s var(--ease-out) both;
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s;
+}
+.resume-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.resume-emblem { width: 52px; height: 52px; flex: none; display: grid; place-items: center; border-radius: 14px; background: var(--surface); }
+.resume-emblem svg { width: 34px; height: 34px; }
+.resume-text { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.resume-text small { color: var(--primary); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.resume-text strong { font-size: 1.05rem; margin: 0.1rem 0; }
+.resume-text span { color: var(--muted); font-size: 0.85rem; }
+.resume-go { background: var(--primary); color: var(--white); padding: 0.5rem 1rem; border-radius: 999px; font-weight: 600; font-size: 0.85rem; flex: none; }
+.dashboard-main > .state-box { margin-bottom: 1.5rem; }
+
+/* ---------- Week chart & bookmarks ---------- */
+.dash-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.25rem; margin-bottom: 1.5rem; }
+.dash-grid .dashboard-section {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 1.2rem 1.3rem; box-shadow: var(--shadow-sm); margin: 0;
+  animation: fadeUp 0.5s 0.1s var(--ease-out) both;
+}
+.dash-section-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.9rem; }
+.dash-section-head h2 { margin: 0 !important; font-size: 1.05rem; }
+.dash-section-head span { color: var(--muted); font-size: 0.82rem; }
+.dash-muted { color: var(--muted); font-size: 0.9rem; margin: 0; }
+
+.week-chart { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.5rem; height: 150px; }
+.week-col { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; }
+.week-bar-area { flex: 1; width: 100%; display: flex; align-items: flex-end; justify-content: center; border-bottom: 1px solid var(--border); }
+.week-bar {
+  position: relative;
+  width: min(26px, 70%);
+  min-height: 4px;
+  background: var(--primary);
+  border-radius: 4px 4px 0 0;
+  transform-origin: bottom;
+  animation: growBar 0.7s var(--ease-out) both;
+  cursor: default;
+}
+.week-bar.zero { background: var(--surface-2); }
+.week-col:nth-child(2) .week-bar { animation-delay: 0.05s; }
+.week-col:nth-child(3) .week-bar { animation-delay: 0.1s; }
+.week-col:nth-child(4) .week-bar { animation-delay: 0.15s; }
+.week-col:nth-child(5) .week-bar { animation-delay: 0.2s; }
+.week-col:nth-child(6) .week-bar { animation-delay: 0.25s; }
+.week-col:nth-child(7) .week-bar { animation-delay: 0.3s; }
+@keyframes growBar { from { transform: scaleY(0); } }
+.week-tip {
+  position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+  white-space: nowrap; font-size: 0.72rem; padding: 0.2rem 0.5rem; border-radius: 6px;
+  background: var(--ink); color: var(--surface); opacity: 0; pointer-events: none; transition: opacity 0.15s;
+}
+.week-col:hover .week-tip { opacity: 1; }
+.week-label { font-size: 0.72rem; color: var(--muted); }
+.week-col.today .week-label { color: var(--ink); font-weight: 700; }
+
+.bookmark-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.bookmark-list a {
+  display: flex; gap: 0.65rem; align-items: flex-start; padding: 0.5rem 0.6rem; border-radius: 10px;
+  text-decoration: none; color: var(--ink); transition: background 0.2s;
+}
+.bookmark-list a:hover { background: var(--primary-soft); }
+.bookmark-list strong { display: block; font-size: 0.9rem; }
+.bookmark-list small { color: var(--muted); font-size: 0.78rem; }
+.bookmark-star { color: #E0A800; }
+
+@media (max-width: 900px) { .dash-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) {
+  .week-bar, .resume-card, .dash-grid .dashboard-section, .streak-chip.on .streak-flame { animation: none; }
+}
+.resume-emblem { position: relative; }
+.resume-emblem .cover-emblem {
+  position: static;
+  width: 34px;
+  transform: none;
+  animation: none;
+}

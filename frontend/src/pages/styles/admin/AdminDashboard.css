@@ -1,0 +1,137 @@
+/* ==================== ADMIN DASHBOARD (page-specific) ====================
+   Shared admin chrome (page shell, sidebar, stats, section, table, badges)
+   now lives in components/styles/admin/AdminSidebar.css, loaded by
+   <AdminSidebar /> on every admin page. Only Quick Actions is unique to
+   this page. */
+
+.admin-quick-actions {
+  margin-bottom: 32px;
+}
+
+.admin-quick-actions h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 16px;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.action-card {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 16px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* A green glow rises from the bottom on hover */
+.action-card::before {
+  content: '';
+  position: absolute;
+  inset: auto -20% -60% -20%;
+  height: 100%;
+  background: radial-gradient(closest-side, var(--primary-tint), transparent);
+  opacity: 0;
+  transition: opacity 0.3s var(--ease-out);
+  pointer-events: none;
+}
+
+.action-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: color-mix(in srgb, var(--primary) 35%, var(--border));
+}
+
+.action-card:hover::before { opacity: 1; }
+
+.action-card:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.action-card span {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  font-size: 26px;
+  background: var(--primary-soft);
+  box-shadow: inset 0 0 0 1px var(--border);
+  transition: transform 0.3s var(--ease-out);
+}
+
+.action-card:hover span { transform: scale(1.08) rotate(-4deg); }
+
+.action-card p {
+  position: relative;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+/* Dashboard banner: exam attempts waiting for review */
+.admin-alert {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: var(--warn-soft);
+  color: var(--warn-ink);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+}
+
+.admin-alert.admin-alert-info {
+  background: var(--info-soft);
+  color: var(--info-ink);
+}
+
+.admin-alert:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-alert-icon {
+  font-size: 26px;
+}
+
+.admin-alert strong {
+  display: block;
+  font-size: 15px;
+}
+
+.admin-alert small {
+  display: block;
+  font-size: 13px;
+  opacity: 0.85;
+  margin-top: 2px;
+}
+
+.admin-alert-go {
+  margin-left: auto;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-alert { transition: none; }
+  .admin-alert:hover, .action-card:hover, .action-card:hover span { transform: none; }
+}

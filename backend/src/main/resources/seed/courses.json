@@ -1,0 +1,1973 @@
+[
+  {
+    "id": 1,
+    "title": "Python Programming",
+    "category": "Programming",
+    "level": "Beginner",
+    "description": "Learn Python from scratch: variables, control flow, functions, data structures, files and object-oriented programming, with hands-on exercises.",
+    "durationWeeks": 8,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "Getting Started",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Introduction to Python",
+            "slug": "introduction-to-python"
+          },
+          {
+            "day": 2,
+            "title": "Installing Python and VS Code",
+            "slug": "installing-python-and-vs-code"
+          },
+          {
+            "day": 3,
+            "title": "Your first program",
+            "slug": "your-first-program"
+          },
+          {
+            "day": 4,
+            "title": "Variables",
+            "slug": "variables"
+          },
+          {
+            "day": 5,
+            "title": "Week 1 practice: personal info card",
+            "slug": "week-1-practice-personal-info-card"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Numbers and Strings",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Data types and type conversion",
+            "slug": "data-types-and-type-conversion"
+          },
+          {
+            "day": 2,
+            "title": "Numbers and math operators",
+            "slug": "numbers-and-math-operators"
+          },
+          {
+            "day": 3,
+            "title": "Strings",
+            "slug": "strings"
+          },
+          {
+            "day": 4,
+            "title": "String methods and f-strings",
+            "slug": "string-methods-and-f-strings"
+          },
+          {
+            "day": 5,
+            "title": "User input and a mini calculator",
+            "slug": "user-input-and-a-mini-calculator"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Making Decisions",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Booleans and comparisons",
+            "slug": "booleans-and-comparisons"
+          },
+          {
+            "day": 2,
+            "title": "if and else",
+            "slug": "if-and-else"
+          },
+          {
+            "day": 3,
+            "title": "elif and nested if",
+            "slug": "elif-and-nested-if"
+          },
+          {
+            "day": 4,
+            "title": "Logical operators",
+            "slug": "logical-operators"
+          },
+          {
+            "day": 5,
+            "title": "Week 3 practice: grade calculator",
+            "slug": "week-3-practice-grade-calculator"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Loops",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "while loops",
+            "slug": "while-loops"
+          },
+          {
+            "day": 2,
+            "title": "for loops and range()",
+            "slug": "for-loops-and-range"
+          },
+          {
+            "day": 3,
+            "title": "break, continue and loop else",
+            "slug": "break-continue-and-loop-else"
+          },
+          {
+            "day": 4,
+            "title": "Nested loops and patterns",
+            "slug": "nested-loops-and-patterns"
+          },
+          {
+            "day": 5,
+            "title": "Week 4 practice: number guessing game",
+            "slug": "week-4-practice-number-guessing-game"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Lists and Tuples",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Lists",
+            "slug": "lists"
+          },
+          {
+            "day": 2,
+            "title": "List methods",
+            "slug": "list-methods"
+          },
+          {
+            "day": 3,
+            "title": "Looping lists and list comprehensions",
+            "slug": "looping-lists-and-list-comprehensions"
+          },
+          {
+            "day": 4,
+            "title": "Tuples",
+            "slug": "tuples"
+          },
+          {
+            "day": 5,
+            "title": "Week 5 practice: to-do list",
+            "slug": "week-5-practice-to-do-list"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Sets, Dictionaries and Functions",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Sets",
+            "slug": "sets"
+          },
+          {
+            "day": 2,
+            "title": "Dictionaries",
+            "slug": "dictionaries"
+          },
+          {
+            "day": 3,
+            "title": "Looping and changing dictionaries",
+            "slug": "looping-and-changing-dictionaries"
+          },
+          {
+            "day": 4,
+            "title": "Writing functions",
+            "slug": "writing-functions"
+          },
+          {
+            "day": 5,
+            "title": "Function arguments and return values",
+            "slug": "function-arguments-and-return-values"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Modules, Errors and Files",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Scope and lambda functions",
+            "slug": "scope-and-lambda-functions"
+          },
+          {
+            "day": 2,
+            "title": "Modules: math, random and datetime",
+            "slug": "modules-math-random-and-datetime"
+          },
+          {
+            "day": 3,
+            "title": "Handling errors with try and except",
+            "slug": "handling-errors-with-try-and-except"
+          },
+          {
+            "day": 4,
+            "title": "Reading files",
+            "slug": "reading-files"
+          },
+          {
+            "day": 5,
+            "title": "Writing files",
+            "slug": "writing-files"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Classes and Final Project",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Classes and objects",
+            "slug": "classes-and-objects"
+          },
+          {
+            "day": 2,
+            "title": "Methods and the __init__ constructor",
+            "slug": "methods-and-the-init-constructor"
+          },
+          {
+            "day": 3,
+            "title": "Inheritance",
+            "slug": "inheritance"
+          },
+          {
+            "day": 4,
+            "title": "Final project part 1: contact book",
+            "slug": "final-project-part-1-contact-book"
+          },
+          {
+            "day": 5,
+            "title": "Final project part 2: finish and next steps",
+            "slug": "final-project-part-2-finish-and-next-steps"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "C Programming Fundamentals",
+    "category": "Programming",
+    "level": "Beginner",
+    "description": "Master the foundations of programming with C: syntax, operators, arrays, strings, pointers, structures and memory management.",
+    "durationWeeks": 6,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "Introduction to C",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "What is C?",
+            "slug": "what-is-c"
+          },
+          {
+            "day": 2,
+            "title": "Setting up GCC",
+            "slug": "setting-up-gcc"
+          },
+          {
+            "day": 3,
+            "title": "Structure of a C program",
+            "slug": "structure-of-a-c-program"
+          },
+          {
+            "day": 4,
+            "title": "Variables and data types",
+            "slug": "variables-and-data-types"
+          },
+          {
+            "day": 5,
+            "title": "printf, scanf and format specifiers",
+            "slug": "printf-scanf-and-format-specifiers"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Operators and Decisions",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Arithmetic and assignment operators",
+            "slug": "arithmetic-and-assignment-operators"
+          },
+          {
+            "day": 2,
+            "title": "Comparison and logical operators",
+            "slug": "comparison-and-logical-operators"
+          },
+          {
+            "day": 3,
+            "title": "if, else if and else",
+            "slug": "if-else-if-and-else"
+          },
+          {
+            "day": 4,
+            "title": "switch and break",
+            "slug": "switch-and-break"
+          },
+          {
+            "day": 5,
+            "title": "Week 2 practice: simple calculator",
+            "slug": "week-2-practice-simple-calculator"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Loops",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "while and do-while loops",
+            "slug": "while-and-do-while-loops"
+          },
+          {
+            "day": 2,
+            "title": "for loops",
+            "slug": "for-loops"
+          },
+          {
+            "day": 3,
+            "title": "break and continue",
+            "slug": "break-and-continue"
+          },
+          {
+            "day": 4,
+            "title": "Nested loops and patterns",
+            "slug": "nested-loops-and-patterns"
+          },
+          {
+            "day": 5,
+            "title": "Week 3 practice: tables and prime numbers",
+            "slug": "week-3-practice-tables-and-prime-numbers"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Arrays and Strings",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Arrays",
+            "slug": "arrays"
+          },
+          {
+            "day": 2,
+            "title": "Two-dimensional arrays",
+            "slug": "two-dimensional-arrays"
+          },
+          {
+            "day": 3,
+            "title": "Strings",
+            "slug": "strings"
+          },
+          {
+            "day": 4,
+            "title": "String functions",
+            "slug": "string-functions"
+          },
+          {
+            "day": 5,
+            "title": "Week 4 practice: student marks report",
+            "slug": "week-4-practice-student-marks-report"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Functions and Pointers",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Functions",
+            "slug": "functions"
+          },
+          {
+            "day": 2,
+            "title": "Parameters and return values",
+            "slug": "parameters-and-return-values"
+          },
+          {
+            "day": 3,
+            "title": "Recursion",
+            "slug": "recursion"
+          },
+          {
+            "day": 4,
+            "title": "Pointers explained",
+            "slug": "pointers-explained"
+          },
+          {
+            "day": 5,
+            "title": "Pointers and arrays",
+            "slug": "pointers-and-arrays"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Structures, Memory and Files",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Structures",
+            "slug": "structures"
+          },
+          {
+            "day": 2,
+            "title": "typedef and enums",
+            "slug": "typedef-and-enums"
+          },
+          {
+            "day": 3,
+            "title": "malloc and free",
+            "slug": "malloc-and-free"
+          },
+          {
+            "day": 4,
+            "title": "File handling",
+            "slug": "file-handling"
+          },
+          {
+            "day": 5,
+            "title": "Final project: student record system",
+            "slug": "final-project-student-record-system"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Java Programming",
+    "category": "Programming",
+    "level": "Intermediate",
+    "description": "Build solid Java skills: OOP principles, inheritance, interfaces, exceptions, collections and an introduction to multithreading.",
+    "durationWeeks": 10,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "Getting Started with Java",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Introduction to Java",
+            "slug": "introduction-to-java"
+          },
+          {
+            "day": 2,
+            "title": "JDK, JVM and JRE",
+            "slug": "jdk-jvm-and-jre"
+          },
+          {
+            "day": 3,
+            "title": "Your first Java program",
+            "slug": "your-first-java-program"
+          },
+          {
+            "day": 4,
+            "title": "Variables and data types",
+            "slug": "variables-and-data-types"
+          },
+          {
+            "day": 5,
+            "title": "Type casting and operators",
+            "slug": "type-casting-and-operators"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Strings, Math and Input",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Strings",
+            "slug": "strings"
+          },
+          {
+            "day": 2,
+            "title": "String methods and StringBuilder",
+            "slug": "string-methods-and-stringbuilder"
+          },
+          {
+            "day": 3,
+            "title": "The Math class",
+            "slug": "the-math-class"
+          },
+          {
+            "day": 4,
+            "title": "Reading input with Scanner",
+            "slug": "reading-input-with-scanner"
+          },
+          {
+            "day": 5,
+            "title": "Week 2 practice: BMI calculator",
+            "slug": "week-2-practice-bmi-calculator"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Control Flow",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "if, else and the ternary operator",
+            "slug": "if-else-and-the-ternary-operator"
+          },
+          {
+            "day": 2,
+            "title": "switch",
+            "slug": "switch"
+          },
+          {
+            "day": 3,
+            "title": "while and do-while loops",
+            "slug": "while-and-do-while-loops"
+          },
+          {
+            "day": 4,
+            "title": "for and for-each loops",
+            "slug": "for-and-for-each-loops"
+          },
+          {
+            "day": 5,
+            "title": "break, continue and practice",
+            "slug": "break-continue-and-practice"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Arrays and Methods",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Arrays",
+            "slug": "arrays"
+          },
+          {
+            "day": 2,
+            "title": "Multidimensional arrays",
+            "slug": "multidimensional-arrays"
+          },
+          {
+            "day": 3,
+            "title": "Methods",
+            "slug": "methods"
+          },
+          {
+            "day": 4,
+            "title": "Method overloading",
+            "slug": "method-overloading"
+          },
+          {
+            "day": 5,
+            "title": "Recursion",
+            "slug": "recursion"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Object-Oriented Programming",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Classes and objects",
+            "slug": "classes-and-objects"
+          },
+          {
+            "day": 2,
+            "title": "Constructors",
+            "slug": "constructors"
+          },
+          {
+            "day": 3,
+            "title": "Encapsulation and access modifiers",
+            "slug": "encapsulation-and-access-modifiers"
+          },
+          {
+            "day": 4,
+            "title": "static members and packages",
+            "slug": "static-members-and-packages"
+          },
+          {
+            "day": 5,
+            "title": "Week 5 practice: bank account",
+            "slug": "week-5-practice-bank-account"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Inheritance and Polymorphism",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Inheritance",
+            "slug": "inheritance"
+          },
+          {
+            "day": 2,
+            "title": "Method overriding and super",
+            "slug": "method-overriding-and-super"
+          },
+          {
+            "day": 3,
+            "title": "Polymorphism",
+            "slug": "polymorphism"
+          },
+          {
+            "day": 4,
+            "title": "Abstract classes",
+            "slug": "abstract-classes"
+          },
+          {
+            "day": 5,
+            "title": "Interfaces",
+            "slug": "interfaces"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Enums, Exceptions and Wrappers",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Enums",
+            "slug": "enums"
+          },
+          {
+            "day": 2,
+            "title": "Exception handling",
+            "slug": "exception-handling"
+          },
+          {
+            "day": 3,
+            "title": "Custom exceptions",
+            "slug": "custom-exceptions"
+          },
+          {
+            "day": 4,
+            "title": "Wrapper classes and autoboxing",
+            "slug": "wrapper-classes-and-autoboxing"
+          },
+          {
+            "day": 5,
+            "title": "Date and time",
+            "slug": "date-and-time"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Collections",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "ArrayList",
+            "slug": "arraylist"
+          },
+          {
+            "day": 2,
+            "title": "LinkedList and iterators",
+            "slug": "linkedlist-and-iterators"
+          },
+          {
+            "day": 3,
+            "title": "HashMap",
+            "slug": "hashmap"
+          },
+          {
+            "day": 4,
+            "title": "HashSet",
+            "slug": "hashset"
+          },
+          {
+            "day": 5,
+            "title": "Sorting with Comparable and Comparator",
+            "slug": "sorting-with-comparable-and-comparator"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "Modern Java",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Generics",
+            "slug": "generics"
+          },
+          {
+            "day": 2,
+            "title": "Lambda expressions",
+            "slug": "lambda-expressions"
+          },
+          {
+            "day": 3,
+            "title": "Streams",
+            "slug": "streams"
+          },
+          {
+            "day": 4,
+            "title": "File I/O",
+            "slug": "file-i-o"
+          },
+          {
+            "day": 5,
+            "title": "Threads basics",
+            "slug": "threads-basics"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Final Project: Library System",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Planning the project",
+            "slug": "planning-the-project"
+          },
+          {
+            "day": 2,
+            "title": "Model classes",
+            "slug": "model-classes"
+          },
+          {
+            "day": 3,
+            "title": "The library service",
+            "slug": "the-library-service"
+          },
+          {
+            "day": 4,
+            "title": "The menu and testing",
+            "slug": "the-menu-and-testing"
+          },
+          {
+            "day": 5,
+            "title": "Review and next steps",
+            "slug": "review-and-next-steps"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "C++ Object-Oriented Programming",
+    "category": "Programming",
+    "level": "Intermediate",
+    "description": "Go beyond C with classes, constructors, operator overloading, templates and the Standard Template Library (STL).",
+    "durationWeeks": 8,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "C++ Basics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Introduction to C++",
+            "slug": "introduction-to-cpp"
+          },
+          {
+            "day": 2,
+            "title": "Input and output with cout and cin",
+            "slug": "input-and-output-with-cout-and-cin"
+          },
+          {
+            "day": 3,
+            "title": "Variables and data types",
+            "slug": "variables-and-data-types"
+          },
+          {
+            "day": 4,
+            "title": "Operators",
+            "slug": "operators"
+          },
+          {
+            "day": 5,
+            "title": "Strings",
+            "slug": "strings"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Control Flow",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "if and else",
+            "slug": "if-and-else"
+          },
+          {
+            "day": 2,
+            "title": "switch",
+            "slug": "switch"
+          },
+          {
+            "day": 3,
+            "title": "while and do-while loops",
+            "slug": "while-and-do-while-loops"
+          },
+          {
+            "day": 4,
+            "title": "for loops",
+            "slug": "for-loops"
+          },
+          {
+            "day": 5,
+            "title": "Week 2 practice: menu calculator",
+            "slug": "week-2-practice-menu-calculator"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Arrays and Functions",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Arrays",
+            "slug": "arrays"
+          },
+          {
+            "day": 2,
+            "title": "Functions",
+            "slug": "functions"
+          },
+          {
+            "day": 3,
+            "title": "Function overloading and default arguments",
+            "slug": "function-overloading-and-default-arguments"
+          },
+          {
+            "day": 4,
+            "title": "Recursion",
+            "slug": "recursion"
+          },
+          {
+            "day": 5,
+            "title": "Week 3 practice: grade book",
+            "slug": "week-3-practice-grade-book"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "References and Pointers",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "References",
+            "slug": "references"
+          },
+          {
+            "day": 2,
+            "title": "Pointers",
+            "slug": "pointers"
+          },
+          {
+            "day": 3,
+            "title": "Pointers and arrays",
+            "slug": "pointers-and-arrays"
+          },
+          {
+            "day": 4,
+            "title": "new and delete",
+            "slug": "new-and-delete"
+          },
+          {
+            "day": 5,
+            "title": "Week 4 practice: dynamic list",
+            "slug": "week-4-practice-dynamic-list"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Classes and Objects",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Classes and objects",
+            "slug": "classes-and-objects"
+          },
+          {
+            "day": 2,
+            "title": "Constructors and destructors",
+            "slug": "constructors-and-destructors"
+          },
+          {
+            "day": 3,
+            "title": "Encapsulation",
+            "slug": "encapsulation"
+          },
+          {
+            "day": 4,
+            "title": "static and const members",
+            "slug": "static-and-const-members"
+          },
+          {
+            "day": 5,
+            "title": "Week 5 practice: bank account class",
+            "slug": "week-5-practice-bank-account-class"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Inheritance and Polymorphism",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Inheritance",
+            "slug": "inheritance"
+          },
+          {
+            "day": 2,
+            "title": "Access levels and multiple inheritance",
+            "slug": "access-levels-and-multiple-inheritance"
+          },
+          {
+            "day": 3,
+            "title": "Virtual functions",
+            "slug": "virtual-functions"
+          },
+          {
+            "day": 4,
+            "title": "Abstract classes",
+            "slug": "abstract-classes"
+          },
+          {
+            "day": 5,
+            "title": "Operator overloading",
+            "slug": "operator-overloading"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Templates and the STL",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Templates",
+            "slug": "templates"
+          },
+          {
+            "day": 2,
+            "title": "vector",
+            "slug": "vector"
+          },
+          {
+            "day": 3,
+            "title": "map and set",
+            "slug": "map-and-set"
+          },
+          {
+            "day": 4,
+            "title": "Iterators and algorithms",
+            "slug": "iterators-and-algorithms"
+          },
+          {
+            "day": 5,
+            "title": "Exceptions",
+            "slug": "exceptions"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Files and Final Project",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "File handling",
+            "slug": "file-handling"
+          },
+          {
+            "day": 2,
+            "title": "Smart pointers",
+            "slug": "smart-pointers"
+          },
+          {
+            "day": 3,
+            "title": "Final project part 1: inventory plan",
+            "slug": "final-project-part-1-inventory-plan"
+          },
+          {
+            "day": 4,
+            "title": "Final project part 2: build it",
+            "slug": "final-project-part-2-build-it"
+          },
+          {
+            "day": 5,
+            "title": "Review and next steps",
+            "slug": "review-and-next-steps"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Web Development with HTML, CSS & JavaScript",
+    "category": "Web Development",
+    "level": "Beginner",
+    "description": "Create responsive websites from scratch with semantic HTML, modern CSS (Flexbox and Grid) and interactive JavaScript.",
+    "durationWeeks": 8,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "HTML Basics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "How the web works",
+            "slug": "how-the-web-works"
+          },
+          {
+            "day": 2,
+            "title": "Your first HTML page",
+            "slug": "your-first-html-page"
+          },
+          {
+            "day": 3,
+            "title": "Headings, paragraphs and formatting",
+            "slug": "headings-paragraphs-and-formatting"
+          },
+          {
+            "day": 4,
+            "title": "Links and images",
+            "slug": "links-and-images"
+          },
+          {
+            "day": 5,
+            "title": "Lists",
+            "slug": "lists"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "More HTML",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Tables",
+            "slug": "tables"
+          },
+          {
+            "day": 2,
+            "title": "Forms",
+            "slug": "forms"
+          },
+          {
+            "day": 3,
+            "title": "Input types and validation",
+            "slug": "input-types-and-validation"
+          },
+          {
+            "day": 4,
+            "title": "Semantic HTML",
+            "slug": "semantic-html"
+          },
+          {
+            "day": 5,
+            "title": "Week 2 practice: profile page",
+            "slug": "week-2-practice-profile-page"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "CSS Basics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Introduction to CSS",
+            "slug": "introduction-to-css"
+          },
+          {
+            "day": 2,
+            "title": "Selectors",
+            "slug": "selectors"
+          },
+          {
+            "day": 3,
+            "title": "Colours and backgrounds",
+            "slug": "colours-and-backgrounds"
+          },
+          {
+            "day": 4,
+            "title": "Text and fonts",
+            "slug": "text-and-fonts"
+          },
+          {
+            "day": 5,
+            "title": "The box model",
+            "slug": "the-box-model"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "CSS Layout",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Display and position",
+            "slug": "display-and-position"
+          },
+          {
+            "day": 2,
+            "title": "Flexbox",
+            "slug": "flexbox"
+          },
+          {
+            "day": 3,
+            "title": "Grid",
+            "slug": "grid"
+          },
+          {
+            "day": 4,
+            "title": "Responsive design",
+            "slug": "responsive-design"
+          },
+          {
+            "day": 5,
+            "title": "Week 4 practice: landing page",
+            "slug": "week-4-practice-landing-page"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "JavaScript Basics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Introduction to JavaScript",
+            "slug": "introduction-to-javascript"
+          },
+          {
+            "day": 2,
+            "title": "Variables and data types",
+            "slug": "variables-and-data-types"
+          },
+          {
+            "day": 3,
+            "title": "Operators",
+            "slug": "operators"
+          },
+          {
+            "day": 4,
+            "title": "Conditions",
+            "slug": "conditions"
+          },
+          {
+            "day": 5,
+            "title": "Loops",
+            "slug": "loops"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Functions, Arrays and Objects",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Functions",
+            "slug": "functions"
+          },
+          {
+            "day": 2,
+            "title": "Arrays",
+            "slug": "arrays"
+          },
+          {
+            "day": 3,
+            "title": "Objects",
+            "slug": "objects"
+          },
+          {
+            "day": 4,
+            "title": "Array methods",
+            "slug": "array-methods"
+          },
+          {
+            "day": 5,
+            "title": "Week 6 practice: quiz logic",
+            "slug": "week-6-practice-quiz-logic"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "The DOM",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Selecting elements",
+            "slug": "selecting-elements"
+          },
+          {
+            "day": 2,
+            "title": "Changing content and styles",
+            "slug": "changing-content-and-styles"
+          },
+          {
+            "day": 3,
+            "title": "Events",
+            "slug": "events"
+          },
+          {
+            "day": 4,
+            "title": "Forms with JavaScript",
+            "slug": "forms-with-javascript"
+          },
+          {
+            "day": 5,
+            "title": "Week 7 practice: to-do app",
+            "slug": "week-7-practice-to-do-app"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "APIs and Final Project",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "localStorage",
+            "slug": "localstorage"
+          },
+          {
+            "day": 2,
+            "title": "Fetching data from APIs",
+            "slug": "fetching-data-from-apis"
+          },
+          {
+            "day": 3,
+            "title": "Final project part 1: plan",
+            "slug": "final-project-part-1-plan"
+          },
+          {
+            "day": 4,
+            "title": "Final project part 2: build",
+            "slug": "final-project-part-2-build"
+          },
+          {
+            "day": 5,
+            "title": "Publishing your website",
+            "slug": "publishing-your-website"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "React for Beginners",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "description": "Build modern single-page apps with React: components, props, state, hooks, routing and talking to a backend API.",
+    "durationWeeks": 6,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "Getting Started with React",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "What is React?",
+            "slug": "what-is-react"
+          },
+          {
+            "day": 2,
+            "title": "Setting up a React project",
+            "slug": "setting-up-a-react-project"
+          },
+          {
+            "day": 3,
+            "title": "JSX",
+            "slug": "jsx"
+          },
+          {
+            "day": 4,
+            "title": "Components",
+            "slug": "components"
+          },
+          {
+            "day": 5,
+            "title": "Props",
+            "slug": "props"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Interactivity",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Handling events",
+            "slug": "handling-events"
+          },
+          {
+            "day": 2,
+            "title": "State with useState",
+            "slug": "state-with-usestate"
+          },
+          {
+            "day": 3,
+            "title": "Conditional rendering",
+            "slug": "conditional-rendering"
+          },
+          {
+            "day": 4,
+            "title": "Lists and keys",
+            "slug": "lists-and-keys"
+          },
+          {
+            "day": 5,
+            "title": "Week 2 practice: like counter cards",
+            "slug": "week-2-practice-like-counter-cards"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Forms and Styling",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Controlled forms",
+            "slug": "controlled-forms"
+          },
+          {
+            "day": 2,
+            "title": "Form validation",
+            "slug": "form-validation"
+          },
+          {
+            "day": 3,
+            "title": "Styling React apps",
+            "slug": "styling-react-apps"
+          },
+          {
+            "day": 4,
+            "title": "Lifting state up",
+            "slug": "lifting-state-up"
+          },
+          {
+            "day": 5,
+            "title": "Week 3 practice: to-do app",
+            "slug": "week-3-practice-to-do-app"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Effects and Data",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "useEffect",
+            "slug": "useeffect"
+          },
+          {
+            "day": 2,
+            "title": "Fetching data",
+            "slug": "fetching-data"
+          },
+          {
+            "day": 3,
+            "title": "Loading and error states",
+            "slug": "loading-and-error-states"
+          },
+          {
+            "day": 4,
+            "title": "useRef",
+            "slug": "useref"
+          },
+          {
+            "day": 5,
+            "title": "Week 4 practice: user directory",
+            "slug": "week-4-practice-user-directory"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Routing and Shared State",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "React Router",
+            "slug": "react-router"
+          },
+          {
+            "day": 2,
+            "title": "Route parameters and navigation",
+            "slug": "route-parameters-and-navigation"
+          },
+          {
+            "day": 3,
+            "title": "Context API",
+            "slug": "context-api"
+          },
+          {
+            "day": 4,
+            "title": "Custom hooks",
+            "slug": "custom-hooks"
+          },
+          {
+            "day": 5,
+            "title": "useReducer",
+            "slug": "usereducer"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Final Project and Deployment",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Final project part 1: plan",
+            "slug": "final-project-part-1-plan"
+          },
+          {
+            "day": 2,
+            "title": "Final project part 2: components",
+            "slug": "final-project-part-2-components"
+          },
+          {
+            "day": 3,
+            "title": "Final project part 3: data and state",
+            "slug": "final-project-part-3-data-and-state"
+          },
+          {
+            "day": 4,
+            "title": "Final project part 4: polish",
+            "slug": "final-project-part-4-polish"
+          },
+          {
+            "day": 5,
+            "title": "Deploying your app",
+            "slug": "deploying-your-app"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "SQL & Database Design",
+    "category": "Database",
+    "level": "Beginner",
+    "description": "Learn to design relational databases and query them with SQL: SELECT, JOINs, grouping, indexes and normalisation.",
+    "durationWeeks": 5,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "SQL Basics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "What is a database?",
+            "slug": "what-is-a-database"
+          },
+          {
+            "day": 2,
+            "title": "Creating tables and data types",
+            "slug": "creating-tables-and-data-types"
+          },
+          {
+            "day": 3,
+            "title": "INSERT",
+            "slug": "insert"
+          },
+          {
+            "day": 4,
+            "title": "SELECT",
+            "slug": "select"
+          },
+          {
+            "day": 5,
+            "title": "WHERE",
+            "slug": "where"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Filtering and Changing Data",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "AND, OR and NOT",
+            "slug": "and-or-and-not"
+          },
+          {
+            "day": 2,
+            "title": "IN, BETWEEN and LIKE",
+            "slug": "in-between-and-like"
+          },
+          {
+            "day": 3,
+            "title": "ORDER BY and LIMIT",
+            "slug": "order-by-and-limit"
+          },
+          {
+            "day": 4,
+            "title": "UPDATE and DELETE",
+            "slug": "update-and-delete"
+          },
+          {
+            "day": 5,
+            "title": "NULL values",
+            "slug": "null-values"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Aggregates and Grouping",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Aggregate functions",
+            "slug": "aggregate-functions"
+          },
+          {
+            "day": 2,
+            "title": "GROUP BY",
+            "slug": "group-by"
+          },
+          {
+            "day": 3,
+            "title": "HAVING",
+            "slug": "having"
+          },
+          {
+            "day": 4,
+            "title": "Aliases and DISTINCT",
+            "slug": "aliases-and-distinct"
+          },
+          {
+            "day": 5,
+            "title": "Week 3 practice: sales report",
+            "slug": "week-3-practice-sales-report"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Joins and Subqueries",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Keys and relationships",
+            "slug": "keys-and-relationships"
+          },
+          {
+            "day": 2,
+            "title": "INNER JOIN",
+            "slug": "inner-join"
+          },
+          {
+            "day": 3,
+            "title": "LEFT and RIGHT JOIN",
+            "slug": "left-and-right-join"
+          },
+          {
+            "day": 4,
+            "title": "Subqueries",
+            "slug": "subqueries"
+          },
+          {
+            "day": 5,
+            "title": "Week 4 practice: school database queries",
+            "slug": "week-4-practice-school-database-queries"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Database Design",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Constraints",
+            "slug": "constraints"
+          },
+          {
+            "day": 2,
+            "title": "Normalisation",
+            "slug": "normalisation"
+          },
+          {
+            "day": 3,
+            "title": "Indexes",
+            "slug": "indexes"
+          },
+          {
+            "day": 4,
+            "title": "Views and transactions",
+            "slug": "views-and-transactions"
+          },
+          {
+            "day": 5,
+            "title": "Final project: library database",
+            "slug": "final-project-library-database"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Data Science with Python",
+    "category": "Data Science",
+    "level": "Advanced",
+    "description": "Analyse and visualise real datasets with NumPy, Pandas and Matplotlib, and build your first machine-learning models.",
+    "durationWeeks": 10,
+    "weeks": [
+      {
+        "number": 1,
+        "title": "Setup and Python Refresher",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "What is data science?",
+            "slug": "what-is-data-science"
+          },
+          {
+            "day": 2,
+            "title": "Setting up Jupyter",
+            "slug": "setting-up-jupyter"
+          },
+          {
+            "day": 3,
+            "title": "Python refresher: data types and collections",
+            "slug": "python-refresher-data-types-and-collections"
+          },
+          {
+            "day": 4,
+            "title": "Python refresher: functions and comprehensions",
+            "slug": "python-refresher-functions-and-comprehensions"
+          },
+          {
+            "day": 5,
+            "title": "Working with CSV files",
+            "slug": "working-with-csv-files"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "NumPy",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "NumPy arrays",
+            "slug": "numpy-arrays"
+          },
+          {
+            "day": 2,
+            "title": "Indexing and slicing",
+            "slug": "indexing-and-slicing"
+          },
+          {
+            "day": 3,
+            "title": "Array operations and broadcasting",
+            "slug": "array-operations-and-broadcasting"
+          },
+          {
+            "day": 4,
+            "title": "Statistics with NumPy",
+            "slug": "statistics-with-numpy"
+          },
+          {
+            "day": 5,
+            "title": "Week 2 practice: exam scores",
+            "slug": "week-2-practice-exam-scores"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Pandas Basics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Pandas Series",
+            "slug": "pandas-series"
+          },
+          {
+            "day": 2,
+            "title": "DataFrames",
+            "slug": "dataframes"
+          },
+          {
+            "day": 3,
+            "title": "Reading data",
+            "slug": "reading-data"
+          },
+          {
+            "day": 4,
+            "title": "Selecting and filtering",
+            "slug": "selecting-and-filtering"
+          },
+          {
+            "day": 5,
+            "title": "Week 3 practice: exploring a dataset",
+            "slug": "week-3-practice-exploring-a-dataset"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Data Wrangling",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Missing data",
+            "slug": "missing-data"
+          },
+          {
+            "day": 2,
+            "title": "Duplicates and data types",
+            "slug": "duplicates-and-data-types"
+          },
+          {
+            "day": 3,
+            "title": "Transforming columns",
+            "slug": "transforming-columns"
+          },
+          {
+            "day": 4,
+            "title": "Merging DataFrames",
+            "slug": "merging-dataframes"
+          },
+          {
+            "day": 5,
+            "title": "Week 4 practice: cleaning a messy file",
+            "slug": "week-4-practice-cleaning-a-messy-file"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Grouping and Time Series",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "groupby",
+            "slug": "groupby"
+          },
+          {
+            "day": 2,
+            "title": "Pivot tables",
+            "slug": "pivot-tables"
+          },
+          {
+            "day": 3,
+            "title": "Dates and time series",
+            "slug": "dates-and-time-series"
+          },
+          {
+            "day": 4,
+            "title": "Text data",
+            "slug": "text-data"
+          },
+          {
+            "day": 5,
+            "title": "Week 5 practice: sales analysis",
+            "slug": "week-5-practice-sales-analysis"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Visualisation",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Matplotlib basics",
+            "slug": "matplotlib-basics"
+          },
+          {
+            "day": 2,
+            "title": "Choosing chart types",
+            "slug": "choosing-chart-types"
+          },
+          {
+            "day": 3,
+            "title": "Subplots and styling",
+            "slug": "subplots-and-styling"
+          },
+          {
+            "day": 4,
+            "title": "Seaborn",
+            "slug": "seaborn"
+          },
+          {
+            "day": 5,
+            "title": "Charts that tell a story",
+            "slug": "charts-that-tell-a-story"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Statistics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Descriptive statistics",
+            "slug": "descriptive-statistics"
+          },
+          {
+            "day": 2,
+            "title": "Distributions",
+            "slug": "distributions"
+          },
+          {
+            "day": 3,
+            "title": "Correlation",
+            "slug": "correlation"
+          },
+          {
+            "day": 4,
+            "title": "Sampling and hypothesis testing",
+            "slug": "sampling-and-hypothesis-testing"
+          },
+          {
+            "day": 5,
+            "title": "Week 7 practice: exploratory analysis",
+            "slug": "week-7-practice-exploratory-analysis"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Machine Learning Basics",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "What is machine learning?",
+            "slug": "what-is-machine-learning"
+          },
+          {
+            "day": 2,
+            "title": "The scikit-learn workflow",
+            "slug": "the-scikit-learn-workflow"
+          },
+          {
+            "day": 3,
+            "title": "Train and test split",
+            "slug": "train-and-test-split"
+          },
+          {
+            "day": 4,
+            "title": "Linear regression",
+            "slug": "linear-regression"
+          },
+          {
+            "day": 5,
+            "title": "Evaluating regression models",
+            "slug": "evaluating-regression-models"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "Classification and Clustering",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Logistic regression",
+            "slug": "logistic-regression"
+          },
+          {
+            "day": 2,
+            "title": "Decision trees",
+            "slug": "decision-trees"
+          },
+          {
+            "day": 3,
+            "title": "Classification metrics",
+            "slug": "classification-metrics"
+          },
+          {
+            "day": 4,
+            "title": "Feature engineering and scaling",
+            "slug": "feature-engineering-and-scaling"
+          },
+          {
+            "day": 5,
+            "title": "Clustering with k-means",
+            "slug": "clustering-with-k-means"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Final Project",
+        "lessons": [
+          {
+            "day": 1,
+            "title": "Final project part 1: question and data",
+            "slug": "final-project-part-1-question-and-data"
+          },
+          {
+            "day": 2,
+            "title": "Final project part 2: cleaning and EDA",
+            "slug": "final-project-part-2-cleaning-and-eda"
+          },
+          {
+            "day": 3,
+            "title": "Final project part 3: modelling",
+            "slug": "final-project-part-3-modelling"
+          },
+          {
+            "day": 4,
+            "title": "Final project part 4: improving the model",
+            "slug": "final-project-part-4-improving-the-model"
+          },
+          {
+            "day": 5,
+            "title": "Final project part 5: presenting results",
+            "slug": "final-project-part-5-presenting-results"
+          }
+        ]
+      }
+    ]
+  }
+]
