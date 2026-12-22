@@ -1,0 +1,5 @@
+target/
+.git/
+*.log
+# Local passwords must never end up inside the image
+src/main/resources/application-local.properties
